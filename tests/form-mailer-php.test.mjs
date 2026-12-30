@@ -37,6 +37,16 @@ function smtpSink(){
  return {mails,server};
 }
 
+// PHP only speaks SMTP on Windows. Elsewhere mail() calls a sendmail program, so this stand-in passes the message on to the sink.
+const sendmail=port=>`#!${process.execPath}
+const net=require('node:net');let raw='';
+process.stdin.setEncoding('latin1').on('data',text=>raw+=text).on('end',()=>{
+ raw=raw.replace(/\\r?\\n/g,'\\r\\n');const to=/^To: *(.+)$/mi.exec(raw)[1].trim();
+ const steps=['HELO test','MAIL FROM:<'+(process.argv.find(arg=>arg.startsWith('-f'))||'').slice(2)+'>','RCPT TO:<'+to+'>','DATA',raw.replace(/^\\./gm,'..')+'\\r\\n.','QUIT'];
+ const socket=net.connect(${port},'127.0.0.1');socket.on('data',()=>steps.length&&socket.write(Buffer.from(steps.shift()+'\\r\\n','latin1')));socket.on('error',()=>process.exit(1));
+});
+`;
+
 function project(){
  const p=newProject('blank');
  const form=makeElement('form');
@@ -60,8 +70,9 @@ test('exported PHP mailer validates on the server and delivers mail through mail
  const {p,form}=project(),files=websiteFiles(p,'','');
  for(const [name,content]of Object.entries(files)){const target=path.join(site,name);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,content);}
  const sink=smtpSink();await new Promise(resolve=>sink.server.listen(0,'127.0.0.1',resolve));t.after(()=>sink.server.close());
+ const relay=path.join(root,'sendmail'),smtp=sink.server.address().port;await writeFile(relay,sendmail(smtp),{mode:0o755});
  const port=await freePort(),origin=`http://127.0.0.1:${port}`;
- const server=spawn(php,['-n','-d','SMTP=127.0.0.1','-d',`smtp_port=${sink.server.address().port}`,'-d','sendmail_from=webseite@example.org','-d','display_errors=0','-S',`127.0.0.1:${port}`,'-t',site],{env:{...process.env,TMP:tmp,TEMP:tmp,TMPDIR:tmp},windowsHide:true,stdio:'ignore'});
+ const server=spawn(php,['-n','-d','SMTP=127.0.0.1','-d',`smtp_port=${smtp}`,...(process.platform==='win32'?[]:['-d',`sendmail_path=${relay}`]),'-d','sendmail_from=webseite@example.org','-d','display_errors=0','-S',`127.0.0.1:${port}`,'-t',site],{env:{...process.env,TMP:tmp,TEMP:tmp,TMPDIR:tmp},windowsHide:true,stdio:'ignore'});
  t.after(()=>server.kill());
  for(let i=0;i<50;i++){try{await fetch(origin+'/index.html');break;}catch{await new Promise(r=>setTimeout(r,100));}}
  const resetLimit=()=>rm(tmp,{recursive:true,force:true,maxRetries:5,retryDelay:200}).then(()=>mkdir(tmp,{recursive:true}));

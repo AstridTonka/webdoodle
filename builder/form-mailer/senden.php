@@ -66,7 +66,7 @@ if (wd_scalar('company_website') !== '' || wd_scalar('_gotcha') !== '') {
     wd_respond(true, $successMessage);
 }
 $elapsed = wd_scalar('_elapsed');
-if ($elapsed !== '' && ctype_digit($elapsed) && (int)$elapsed < 2) {
+if ($elapsed !== '' && preg_match('/^\d+$/D', $elapsed) && (int)$elapsed < 2) {
     wd_respond(true, $successMessage);
 }
 
@@ -541,7 +541,7 @@ function wd_rate_limited(int $max, int $window): bool
     flock($handle, LOCK_EX);
     $times = [];
     foreach (explode(',', (string)stream_get_contents($handle)) as $time) {
-        if (ctype_digit($time) && (int)$time > $now - $window) {
+        if (preg_match('/^\d+$/D', $time) && (int)$time > $now - $window) {
             $times[] = (int)$time;
         }
     }
