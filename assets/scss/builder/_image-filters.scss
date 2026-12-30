@@ -1,0 +1,5 @@
+.site-root :is(.element-image,.element-slider,.element-html-figure,.element-html-picture,.element-html-map,.element-html-area) img,
+.site-root .element-html-svg > svg,
+.site-root .element-input-image > input[type=image] {
+  filter: var(--image-filter,none);
+}

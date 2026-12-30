@@ -1,0 +1,21 @@
+# Einheitliche Zeilenenden auf allen Systemen
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
+*.wasm binary
+*.glb binary
+*.zip binary
+*.pdf binary
+
+# Startdateien für Windows brauchen Windows-Zeilenenden
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

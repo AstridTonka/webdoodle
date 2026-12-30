@@ -1,0 +1,21 @@
+// Editor styles. Module order preserves the control and dialog cascade.
+@use "components/buttons";
+@use "builder/text-case";
+@use "builder/selection";
+@use "builder/structure-editor";
+@use "builder/navigation-icons";
+@use "builder/site-chrome-editor";
+@use "builder/page-seo";
+@use "builder/spacing-sliders";
+@use "builder/upload-progress";
+@use "builder/ai-reference";
+@use "builder/studio-workspace";
+@use "builder/studio-wizard";
+@use "builder/studio-controls";
+@use "builder/studio-previews";
+@use "builder/color-picker";
+@use "builder/frames";
+@use "builder/studio-tools";
+@use "builder/studio-delivery";
+@use "builder/studio-legibility";
+@use "builder/studio-backup";

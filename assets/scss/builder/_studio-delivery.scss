@@ -1,0 +1,65 @@
+// Dialog „Wohin mit den Nachrichten?“: Versandweg, Empfänger und Spam-Schutz.
+.delivery-modal {
+  [hidden] { display: none !important; }
+  > p:not([class]) { font-size: 14px; line-height: 1.6; color: var(--ui-text-emphasis); }
+  fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+  .field { margin-block: 18px; }
+  .field > span { font-size: 13px; color: var(--ui-text-emphasis); font-weight: 550; }
+  code { font-size: 12px; background: var(--ui-gray-100); border-radius: 4px; padding: 1px 4px; color: var(--ui-text-emphasis); }
+}
+
+.field-hint { display: block; margin-top: 6px; font-size: 12px; line-height: 1.55; color: var(--ui-text-soft); font-weight: 400; }
+
+.delivery-choices {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 22px 0 6px !important;
+  legend { font-size: 13px; font-weight: 600; color: var(--ui-text-emphasis); margin-bottom: 8px; padding: 0; }
+}
+
+.delivery-choice {
+  position: relative; display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; cursor: pointer;
+  border: 1px solid var(--ui-gray-300); border-radius: 10px; background: var(--ui-gray-0); transition: border-color .15s, box-shadow .15s, background .15s;
+  input { margin: 3px 0 0; width: 18px; height: 18px; flex: none; accent-color: var(--purple); }
+  span { display: grid; gap: 4px; }
+  strong { font-size: 14px; font-weight: 600; color: var(--ui-text-strong); }
+  em { font-style: normal; font-size: 11px; font-weight: 600; letter-spacing: .02em; color: #fff; background: var(--ui-accent-700); border-radius: 999px; padding: 2px 8px; margin-left: 6px; vertical-align: 1px; }
+  small { font-size: 12px; line-height: 1.5; color: var(--ui-text-soft); }
+  &:hover { border-color: var(--ui-accent-300); }
+  &:has(input:checked) { border-color: var(--purple); background: var(--ui-gray-50); box-shadow: 0 0 0 1px var(--purple); }
+  &:has(input:focus-visible) { outline: 2px solid var(--purple); outline-offset: 2px; }
+}
+
+.delivery-details {
+  margin: 16px 0; border: 1px solid var(--ui-gray-200); border-radius: 8px; padding: 0 14px;
+  > summary { cursor: pointer; padding: 12px 0; font-size: 13px; font-weight: 600; color: var(--ui-text-emphasis); }
+  &[open] { padding-bottom: 6px; }
+  .small-note { font-size: 12px; line-height: 1.6; color: var(--ui-text-soft); }
+}
+
+.delivery-captcha { margin-top: 6px !important; }
+
+.form-error:empty { display: none; }
+.form-error { margin: 14px 0 0; padding: 10px 12px; border-radius: 8px; background: var(--ui-danger-bg); border: 1px solid var(--ui-danger-line); color: var(--ui-danger-text); font-size: 13px; line-height: 1.5; }
+
+.delivery-actions { display: grid; gap: 10px; margin-top: 22px; }
+
+.standard-modal [data-export-delivery] {
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  background: var(--ui-success-bg);
+  border-color: var(--ui-success-line);
+  &.export-warnings { background: var(--ui-warning-bg); border-color: var(--ui-warning-line); }
+  strong { display: inline-block; margin-bottom: 4px; }
+  .text-button { color: inherit; margin: 6px 0 0; padding: 4px 0; font-weight: 600; text-decoration: underline; }
+}
+
+.delivery-remove {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--ui-gray-150);
+  small { font-size: 12px; color: var(--ui-text-soft); }
+}
+
+.text-button.text-button-danger { color: var(--ui-danger-text); padding: 4px 0; min-height: 0; margin: 0; }
+
+// Status im Formular-Inspektor
+.delivery-status { margin: 18px 0 8px; padding: 10px 12px; border-radius: 8px; font-size: 12px; line-height: 1.5; background: var(--ui-warning-bg); border: 1px solid var(--ui-warning-line); color: var(--ui-warning-text); }
+.delivery-status.is-ready { background: var(--ui-success-bg); border-color: var(--ui-success-line); color: var(--ui-success-text); }

@@ -1,0 +1,7 @@
+// Editor base styles (workspace, sidebars, inspector, dialogs) -> builder/studio.css.
+// Separate from editor-theme.css, which contains the button styles shared by the previews.
+@use "builder/studio-tokens";
+@use "builder/studio-base";
+@use "builder/canvas-dock";
+@use "builder/inspector-quick";
+@use "builder/studio-review";

@@ -1,0 +1,297 @@
+// Designer view of the style tab: "Schnell gestalten" chips on top, folded detail groups below.
+.responsive-pill {
+  margin: 0 0 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--ui-gray-50);
+  border: 1px solid var(--ui-gray-150);
+  color: var(--ui-text-soft);
+  font-size: 10px;
+  width: fit-content;
+}
+.inspector-quick {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 14px;
+  padding: 12px;
+  border: 1px solid var(--ui-gray-150);
+  border-radius: 10px;
+  background: var(--ui-gray-50);
+}
+.inspector-quick .panel-section-label {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.7px;
+  color: var(--ui-text-soft);
+}
+.quick-row {
+  display: grid;
+  gap: 5px;
+}
+.quick-label {
+  font-size: 10px;
+  color: var(--ui-text-muted);
+}
+.quick-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+// Layers in an Ebenen container: the nine places as a compact grid, "Frei" next to it.
+.quick-row-position .quick-chips {
+  align-items: flex-end;
+  gap: 10px;
+}
+.quick-label small {
+  margin-left: 4px;
+  color: var(--ui-text-disabled);
+  font-size: 9px;
+}
+.quick-row-order .quick-chip:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.quick-row-position .stack-anchor {
+  grid-template-columns: repeat(3, 28px);
+  gap: 4px;
+  margin: 0;
+  button {
+    width: 28px;
+    height: 28px;
+  }
+}
+.quick-chip {
+  min-width: 34px;
+  height: 28px;
+  padding: 0 9px;
+  border: 1px solid var(--ui-gray-200);
+  border-radius: 7px;
+  background: var(--ui-gray-0);
+  color: var(--ui-text);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.quick-chip:hover {
+  border-color: var(--ui-accent-500);
+}
+.quick-chip[aria-pressed='true'] {
+  background: var(--ui-accent-500);
+  border-color: var(--ui-accent-500);
+  color: #fff;
+}
+.quick-chip:focus-visible,
+.quick-swatch:focus-visible {
+  outline: 2px solid var(--ui-accent-500);
+  outline-offset: 2px;
+}
+.quick-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.quick-swatch {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  padding: 2px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.quick-swatch > i {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #0003;
+}
+.quick-swatch > i.is-auto {
+  background: linear-gradient(135deg, transparent 45%, #d64545 45%, #d64545 55%, transparent 55%), var(--ui-gray-0);
+}
+.quick-swatch[aria-pressed='true'] {
+  border-color: var(--ui-accent-500);
+  box-shadow: 0 0 0 1px var(--ui-accent-500);
+}
+.quick-hint {
+  margin: 0;
+  font-size: 10px;
+  color: var(--ui-text-faint);
+}
+// Folded groups.
+details.inspector-fold {
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--ui-gray-200);
+}
+details.inspector-fold > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 2px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ui-text-strong);
+}
+details.inspector-fold > summary::-webkit-details-marker {
+  display: none;
+}
+details.inspector-fold > summary::after {
+  content: '';
+  margin-left: auto;
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  opacity: 0.55;
+  transition: transform 0.15s;
+}
+details.inspector-fold[open] > summary::after {
+  transform: rotate(225deg);
+}
+details.inspector-fold > summary:hover {
+  color: var(--ui-accent-text-soft);
+}
+.fold-active {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ui-accent-500);
+}
+.inspector-fold-body {
+  padding: 2px 0 16px;
+  min-width: 0;
+}
+.inspector-fold-body > details.custom-css-controls > summary {
+  display: none;
+}
+
+// Exact values adopted from the detail groups, behind "…".
+.quick-more {
+  min-width: 30px;
+  padding: 0 7px;
+  letter-spacing: 1px;
+}
+.quick-more[aria-expanded='true'] {
+  border-color: var(--ui-accent-500);
+  color: var(--ui-accent-text-soft);
+}
+.quick-custom {
+  margin-top: 4px;
+  padding: 8px;
+  border-radius: 8px;
+  background: var(--ui-gray-0);
+  border: 1px solid var(--ui-gray-150);
+  min-width: 0;
+}
+.quick-custom .field-row,
+.quick-custom .field,
+.quick-custom .theme-color {
+  margin: 0;
+}
+.finetuning-label {
+  margin: 18px 0 2px;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.7px;
+  color: var(--ui-text-soft);
+}
+
+.layout-quick .flex-ratio-choices,
+.layout-quick .grid-preset-choices,
+.layout-quick .grid-blueprint {
+  margin: 0;
+}
+
+// Content tab: a one-line hint instead of the box, optional parts folded.
+.content-hint {
+  margin: 0 0 8px;
+}
+details.content-fold {
+  margin-top: 10px;
+}
+details.content-fold .quick-row {
+  margin-top: 10px;
+}
+
+// Technical details of a form field, folded away.
+.form-field-tech {
+  margin: 4px 0 10px;
+}
+.form-field-tech > summary {
+  cursor: pointer;
+  font-size: 10px;
+  color: var(--ui-text-muted);
+  padding: 4px 0;
+}
+
+// "Zurücksetzen" at the end of a group with changed settings.
+.fold-reset {
+  display: block;
+  margin: 14px 0 0 auto;
+  padding: 5px 10px;
+  border: 1px solid var(--ui-gray-200);
+  border-radius: 6px;
+  background: var(--ui-gray-0);
+  color: var(--ui-text-muted);
+  font: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+.fold-reset:hover,
+.fold-reset:focus-visible {
+  border-color: var(--ui-accent-500);
+  color: var(--ui-accent-text-soft);
+}
+
+// Opening hours editor in the content tab.
+.hours-week { display: grid; gap: 6px; margin-bottom: 8px; }
+.hours-day { display: grid; grid-template-columns: 46px minmax(0, 1fr); align-items: start; gap: 6px; }
+.hours-day-name { display: flex; align-items: center; gap: 5px; padding-top: 6px; font-size: 11px; font-weight: 600; }
+.hours-closed { padding-top: 6px; font-size: 11px; color: var(--ui-text-faint); }
+.hours-ranges { display: grid; gap: 4px; }
+.hours-range { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.hours-range input[type='time'] { flex: 1 1 0; }
+// The narrow panel needs the room more than the clock icon; hours and minutes are typed or stepped.
+.hours-range input[type='time']::-webkit-calendar-picker-indicator { display: none; }
+.hours-range .icon-button { flex: 0 0 22px; width: 22px; padding: 0; }
+.hours-range input[type='time'] { width: 100%; min-width: 0; padding: 5px 6px; border: 1px solid var(--ui-gray-200); border-radius: 6px; background: var(--ui-gray-0); color: var(--ui-text); font: inherit; font-size: 11px; }
+.hours-add { justify-self: start; padding: 3px 8px; border: 1px dashed var(--ui-gray-300); border-radius: 6px; background: transparent; color: var(--ui-text-muted); font: inherit; font-size: 10px; cursor: pointer; }
+.hours-copy { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.hours-copy .btn { padding: 5px 9px; font-size: 10px; }
+.hours-season { display: grid; gap: 6px; margin-bottom: 8px; }
+.hours-special { display: grid; gap: 6px; padding: 8px; margin-bottom: 8px; border: 1px solid var(--ui-gray-150); border-radius: 8px; }
+.hours-special-dates { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.hours-special-dates input { flex: 1 1 0; }
+.hours-special input[type='text'], .hours-special-dates input { width: 100%; min-width: 0; padding: 5px 6px; border: 1px solid var(--ui-gray-200); border-radius: 6px; background: var(--ui-gray-0); color: var(--ui-text); font: inherit; font-size: 11px; }
+
+.hours-eve { display: grid; gap: 4px; margin-bottom: 8px; }
+
+// "Sichtbar auf": three chips per element or section (pressed = shown on that device).
+.device-visibility {
+  display: grid;
+  gap: 6px;
+  margin: 2px 0 12px;
+}
+.device-visibility-label {
+  font-size: 10px;
+  color: var(--ui-text-muted);
+}
+.device-visibility-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.device-visibility .quick-chip[aria-pressed='false'] {
+  text-decoration: line-through;
+  opacity: 0.75;
+}

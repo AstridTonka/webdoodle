@@ -1,0 +1,67 @@
+.theme-preview {
+  font-size: var(--body-absolute-size, 16px);
+  font-weight: var(--body-weight, 400);
+  letter-spacing: var(--body-tracking, 0em);
+  h4 {
+    font-family: var(--h2-font, var(--font-heading));
+    font-weight: var(--h2-weight, 600);
+    letter-spacing: var(--h2-tracking, -.0375em);
+    line-height: var(--h2-leading, 1.12);
+  }
+}
+.theme-preview p, .wizard-modal .theme-preview p { line-height: var(--body-leading, 1.65); }
+.theme-preview p { font-size: calc(var(--body-absolute-size, 16px) * .75); }
+.wizard-modal .theme-preview p { font-size: max(14px, calc(var(--body-absolute-size, 16px) * .8)); }
+
+.preview-typography {
+  padding-bottom: 22px; margin-bottom: 24px; border-bottom: 1px solid var(--border);
+  .theme-preview-kicker { margin-bottom: 16px; }
+}
+.preview-type-family, .preview-type-label {
+  display: block; font-family: ui-sans-serif, system-ui, sans-serif;
+  font-weight: 400; letter-spacing: 0; line-height: 1.6; overflow-wrap: anywhere;
+}
+.preview-type-family { font-size: 12px; font-weight: 600; color: var(--heading); margin: 18px 0 8px; }
+.preview-type-row {
+  padding: 12px; margin-bottom: 8px; border: 1px solid transparent; border-radius: 8px;
+  &[aria-current] { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 6%, var(--paper)); }
+  p { overflow-wrap: anywhere; }
+}
+.preview-type-label { font-size: 11px; color: var(--muted); margin-bottom: 7px; }
+
+.wizard-theme-step { margin-top: 22px; }
+.wizard-next-step { font-size: 12px; color: var(--ui-text-muted); margin: 12px 0 0; text-align: right; }
+.wizard-stage-preview { min-width: 0; flex-shrink: 0; position: relative; z-index: 1; }
+.wizard-stage-preview .search-preview { margin-top: 28px; background: var(--ui-gray-0); padding: 22px; border-radius: 12px; }
+.wizard-modal .wizard-progress { flex-wrap: wrap; gap: 5px; }
+.wizard-modal .wizard-progress > span { flex: 0 1 18px; }
+.wizard-modal .wizard-progress small { flex-basis: 100%; margin: 8px 0 0; }
+.theme-preview[data-preview-mode=fonts] .preview-typography { margin: 0; padding: 0; border: 0; }
+.preview-color-swatches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 26px; }
+.preview-color-swatches > div { display: flex; gap: 8px; align-items: center; min-width: 0; }
+.preview-color-swatches i { width: 32px; height: 40px; border: 1px solid #0002; border-radius: 6px; flex-shrink: 0; }
+.preview-color-swatches span { font: 11px/1.5 ui-sans-serif, system-ui, sans-serif; letter-spacing: 0; overflow-wrap: anywhere; }
+.preview-color-swatches small { display: block; color: var(--muted); font-size: 10px; }
+// Buttons sit directly on the chosen page background, not on a card in the surface colour.
+.theme-preview .preview-button-examples { padding: 0; border: 0; background: none; }
+.theme-preview .preview-button-examples :is(p, .preview-type-label), .wizard-modal .theme-preview .theme-preview-kicker { color: color-mix(in srgb, var(--ink) 80%, var(--paper)); }
+.preview-button-examples { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.preview-button-examples .preview-type-label { margin: 0; }
+.preview-button-examples p { margin: 8px 0 0; }
+.preview-background-scene {
+  min-height: 300px; display: flex; align-items: center; padding: 28px 12px;
+  background-color: var(--paper); background-image: linear-gradient(var(--page-overlay), var(--page-overlay)), var(--page-gradient), var(--page-image);
+  background-size: auto, auto, var(--page-image-size); background-position: center, center, var(--page-image-position); background-repeat: no-repeat, no-repeat, var(--page-image-repeat);
+}
+.preview-background-scene .theme-preview-surface { width: 100%; }
+.theme-preview .preview-example-note { margin: 18px 0 0; }
+.preview-image-example { margin: 0; }
+.preview-image-example img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); display: block; }
+// The example motif is shown whole on its white background.
+.preview-image-example img.is-example { object-fit: contain; background: #fff; }
+.preview-image-example figcaption { font: 13px/1.8 ui-sans-serif, system-ui, sans-serif; letter-spacing: 0; padding-top: 16px; }
+.preview-brand-example { display: flex; flex-direction: column; gap: 14px; padding: 18px 0; overflow-wrap: anywhere; }
+.preview-brand-example img { max-width: 180px; max-height: 80px; object-fit: contain; align-self: flex-start; }
+.preview-brand-symbol { color: var(--primary); font-size: 48px; line-height: 1; }
+.preview-browser-example { display: flex; align-items: center; gap: 9px; font: 12px/1.6 ui-sans-serif, system-ui, sans-serif; letter-spacing: 0; padding: 10px; margin-bottom: 24px; border-radius: 8px; background: var(--surface); overflow-wrap: anywhere; }
+.preview-browser-example img { width: 20px; height: 20px; object-fit: contain; }

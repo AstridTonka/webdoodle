@@ -1,0 +1,6 @@
+.site-root::selection,.site-root ::selection,.theme-preview::selection,.theme-preview ::selection {
+  background-color: var(--selection-background,#e5eece);
+  color: var(--selection-text,#171923);
+  text-shadow: none;
+}
+.preview-selection-example { user-select: text; cursor: text; }

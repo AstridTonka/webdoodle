@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>webdoodle · Vorschau</title>
+</head>
+<body>
+<script>
+  // Never render project markup at the origin of the editor, including on direct visits.
+  if (self !== parent && self.origin === 'null' && /^#[a-f0-9-]{36}$/.test(location.hash)) {
+    const channel = new MessageChannel();
+    channel.port1.onmessage = ({data}) => {
+      channel.port1.close();
+      if (typeof data !== 'string' || self.origin !== 'null') return;
+      document.open();
+      document.write(data);
+      document.close();
+    };
+    parent.postMessage(location.hash.slice(1), location.origin, [channel.port2]);
+  }
+</script>
+</body>
+</html>

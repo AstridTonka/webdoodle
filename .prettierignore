@@ -1,0 +1,12 @@
+# Generierte Dateien und Daten: werden von Skripten erzeugt
+builder/form-mailer-source.mjs
+builder/google-font-catalog.mjs
+builder/google-font-licenses.mjs
+builder/icon-catalog.mjs
+builder/motion-source.mjs
+builder/vendor/
+builder/*.css
+node_modules/
+.runtime/
+.tmp/
+.backups/

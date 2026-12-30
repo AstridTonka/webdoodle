@@ -1,0 +1,35 @@
+.site-root {
+ .element-icon {
+  width: var(--icon-box-width,auto); height: auto; min-height: 0;
+  aspect-ratio: var(--icon-box-ratio,auto);
+  border-radius: var(--icon-box-radius,var(--element-radius,0px));
+  align-self: var(--icon-box-self,stretch); justify-self: var(--icon-box-position,stretch);
+ }
+ .nested-element.element-icon { align-self: var(--icon-box-position,auto); }
+ .content-icon { text-align: var(--icon-content-align,inherit); line-height: 1; padding: var(--icon-content-padding,4px); }
+ .content-icon .wd-icon { font-size: var(--icon-size,48px); }
+ .content-pdf { position: relative; width: 100%; min-width: 0; }
+ .content-pdf>iframe { display: block; width: 100%; max-width: 100%; min-height: 250px; aspect-ratio: auto; }
+ .content-pdf>a { display: inline-block; margin-top: 8px; font-size: .85em; }
+ .content-author-list { display: block; columns: var(--list-columns,1); margin: 0; padding-left: var(--list-indent,24px); }
+ .content-author-list>li { margin: 0 0 var(--list-gap,8px); break-inside: avoid; }
+ .content-author-list>li::marker { color: var(--list-marker,var(--primary)); }
+ .content-author-list.list-with-icons { padding-left: 0; }
+ // Icon bullets sit in the middle of the first text line (icon fonts are not reliable at the baseline):
+ // the icon box is exactly one text line high and centers its glyph.
+ .content-author-list.list-with-icons>li { display: flex; align-items: flex-start; gap: 10px; }
+ .content-author-list>li>.wd-icon { flex: 0 0 auto; color: var(--list-marker,var(--primary)); font-size: 1.1em; }
+ .content-author-list.list-with-icons>li>.wd-icon { display: inline-flex; align-items: center; justify-content: center; font-size: 1em; line-height: inherit; height: 1lh; scale: 1.1; }
+ .content-table-scroll { width: 100%; overflow-x: auto; min-width: 0; }
+ .content-author-table { border-collapse: collapse; width: 100%; margin: 0; color: var(--table-color,inherit); }
+ .content-author-table :is(td,th) { padding: var(--table-padding,12px); text-align: inherit; vertical-align: top; }
+ .content-author-table.is-bordered :is(td,th) { border: 1px solid var(--table-border,var(--border)); }
+ .content-author-table :is(thead,tfoot) { background: var(--table-head-bg,var(--surface)); color: var(--table-head-color,var(--ink)); }
+ .content-author-table tfoot { font-weight: 600; border-top: 2px solid var(--table-border,var(--border)); }
+ .content-author-table.is-striped tbody>tr:nth-child(even) { background: var(--table-stripe,var(--surface)); color: var(--table-stripe-color,inherit); }
+ .content-author-table caption { text-align: inherit; font-weight: 600; margin-bottom: 12px; }
+ .content-html-embed.has-ratio>iframe { position: absolute; inset: 0; height: 100%; }
+ .element-button>.site-button,.element-download>.site-button { width: var(--button-author-width,auto); max-width: 100%; white-space: normal; }
+ .nested-element:is(.element-button,.element-download) { width: var(--button-wrapper-width,auto); }
+ .content-download { gap: .6em; }
+}

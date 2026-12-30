@@ -1,0 +1,33 @@
+@use "variables";
+@use "colors";
+
+// Shared by website buttons and the editor design preview; no global button classes.
+@mixin builder-button {
+    cursor: pointer;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: var(--button-fill, var(--brand));
+    color: var(--button-color, white) !important;
+    border: var(--button-border, 1px) solid var(--button-outline, var(--brand));
+    border-radius: var(--button-radius, var(--radius-btn));
+    font-family: var(--font-button, var(--font-body));
+    font-size: var(--button-size, 14px) !important;
+    font-weight: var(--button-weight, 600);
+    padding: var(--button-y, 12px) var(--button-x, 24px);
+    transition: background-color .3s ease, color .3s ease, border-color .3s ease, box-shadow .3s ease, filter .3s ease, transform .3s ease;
+
+    .button-icon { display: block; width: 1.2em; height: 1.2em; flex: 0 0 1.2em; pointer-events: none; }
+
+    &:hover, &:focus-visible, &.is-hover-preview {
+        background: var(--button-hover-fill, var(--brand));
+        color: var(--button-hover-color, white) !important;
+        border-color: var(--button-hover-border, var(--brand));
+        transform: translateY(var(--button-lift, 0px));
+        filter: none;
+    }
+}
+
+// Filled buttons – background via CSS custom property

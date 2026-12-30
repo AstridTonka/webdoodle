@@ -1,0 +1,8 @@
+#!/bin/sh
+# webdoodle: schnelle Prüfung vor jedem Commit (Syntax + Datenmodell/Export/Laufzeit, unter einer Minute).
+# Die vollständigen Bedienungstests laufen mit: npm test
+# Im Notfall überspringen: git commit --no-verify
+node_bin=node
+if [ -x ".runtime/node/node.exe" ]; then node_bin=".runtime/node/node.exe"; elif [ -x ".runtime/node/bin/node" ]; then node_bin=".runtime/node/bin/node"; fi
+"$node_bin" scripts/check.mjs || exit 1
+"$node_bin" scripts/test.mjs --quick || { echo "Tests fehlgeschlagen – Commit abgebrochen."; exit 1; }

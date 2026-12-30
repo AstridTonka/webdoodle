@@ -1,0 +1,28 @@
+// System font defaults. Project fonts are configured at runtime.
+$font-system-sans:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    "Noto Sans",
+    "Liberation Sans",
+    Arial,
+    sans-serif;
+
+$font-system-mono:
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    "Liberation Mono",
+    "Courier New",
+    monospace;
+
+:root {
+  --font-body: #{$font-system-sans};
+  --font-heading: #{$font-system-sans};
+  --font-mono: #{$font-system-mono};
+}
+body { font-family: var(--font-body); font-size: 1rem; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); }

@@ -1,0 +1,33 @@
+.site-root {
+ .layout-wrapper { isolation:isolate; justify-content:flex-start; }
+ .layout-wrapper>.section-background { border-radius:inherit; }
+ .layout-container { position:relative; width:100%; max-width:var(--container-max-width,100%); margin-inline:auto; min-height:max(48px,var(--container-min-height,0px)); flex:1; gap:var(--container-row-gap,var(--container-gap)) var(--container-gap); z-index:1; }
+ .layout-grid { display:grid; grid-template-columns:var(--container-template); grid-template-rows:var(--container-row-template); grid-auto-rows:var(--container-min-row,100px); align-items:stretch; align-content:start; }
+ .layout-grid>.layout-cell { overflow:var(--cell-overflow,hidden); scrollbar-width:thin; scrollbar-color:var(--cell-scrollbar-thumb,var(--primary)) var(--cell-scrollbar-track,transparent); }
+ .layout-grid>.layout-cell::-webkit-scrollbar { width:10px; height:10px; }
+ .layout-grid>.layout-cell::-webkit-scrollbar-thumb { background:var(--cell-scrollbar-thumb,var(--primary)); border-radius:999px; }
+ .layout-grid>.layout-cell::-webkit-scrollbar-track,.layout-grid>.layout-cell::-webkit-scrollbar-corner { background:var(--cell-scrollbar-track,transparent); }
+ .layout-flex { display:flex; flex-direction:var(--container-direction); flex-wrap:var(--container-wrap); justify-content:var(--container-justify); align-items:var(--container-align); align-content:var(--container-align-content); }
+ // A blending element must reach the section background: the columns and containers around it give up
+ // their isolation and layer (an inline style, hence !important). Their own background layer then moves up to
+ // the normal layer, where it still comes before the content but no longer slips behind the section.
+ :is(.layout-wrapper,.layout-cell,.layout-container):has(.has-blend) { isolation:auto !important; z-index:auto !important; }
+ :is(.layout-wrapper,.layout-cell):has(.has-blend)>.section-background { z-index:0; }
+ .layout-cell { position:relative; isolation:isolate; display:flex; flex-direction:column; gap:var(--container-gap); min-width:0; min-height:32px; }
+ .layout-flex>.layout-cell {
+  // Reset on each cell so a nested Flex container cannot inherit an outer width.
+  --cell-flex-basis:initial; --cell-flex-grow:initial; --cell-flex-shrink:initial;
+  flex:var(--cell-flex-grow,var(--container-grow)) var(--cell-flex-shrink,1) var(--cell-flex-basis,var(--container-cell-basis,calc((100% - (var(--container-columns) - 1) * var(--container-gap)) * var(--cell-weight) / var(--container-weight-sum))));
+  width:var(--container-cell-width,auto);
+ }
+ .nested-element { flex-shrink:0; width:auto; min-width:0; }
+ // Keep uploaded images in flow so their column retains the image height.
+ .nested-element.element-image { width:100%; max-width:100%; min-height:0; max-height:100%; flex-shrink:1; }
+ .nested-element.element-image>img { position:static; max-width:100%; height:auto; max-height:100%; min-height:0; object-fit:contain; }
+ .layout-cell.cell-row>.nested-element { flex-shrink:1; }
+ // The pictures of a gallery lie on top of each other and give it no width of their own: without this, a
+ // column that does not stretch its content shrinks the gallery to its dots, or to nothing without them.
+ .layout-cell:not(.cell-row,.stack-stage)>.nested-element.element-slider { align-self:stretch; }
+ .layout-cell.cell-row>.nested-element.element-slider { width:100%; }
+ @media(max-width:760px){.layout-grid{grid-template-columns:var(--container-mobile-template,minmax(0,1fr));grid-template-rows:var(--container-mobile-rows,none);grid-auto-rows:minmax(var(--container-min-row,100px),auto)}.layout-grid>.layout-cell{grid-column:auto!important;grid-row:auto!important}}
+}

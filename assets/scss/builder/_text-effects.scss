@@ -1,0 +1,17 @@
+.site-root .text-effect-text {
+  display: block;
+  background-image: var(--text-paint-image,none);
+  background-position: var(--text-paint-position,50% 50%);
+  background-size: cover;
+  background-repeat: no-repeat;
+  -webkit-background-clip: var(--text-paint-clip,border-box);
+  background-clip: var(--text-paint-clip,border-box);
+  -webkit-text-fill-color: var(--text-paint-fill,currentColor);
+  -webkit-text-stroke: var(--text-paint-stroke,0 transparent);
+  filter: var(--text-paint-filter,none);
+}
+.site-root .text-effect-definitions { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+.site-root .text-effect-text::selection,.site-root .text-effect-text ::selection { -webkit-text-fill-color: var(--selection-text,#171923); }
+@media (forced-colors: active) {
+  .site-root .text-effect-text { background-image: none; -webkit-text-fill-color: CanvasText; -webkit-text-stroke: 0; filter: none; }
+}

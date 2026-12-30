@@ -1,0 +1,139 @@
+// Editor color palette. Light is the default; dark via data-theme="dark" or the system setting.
+// All editor modules use these variables instead of fixed colors.
+// Erzeugt von .tmp/darkmode-apply.mjs, danach von Hand gepflegt.
+
+@mixin dark-palette {
+  color-scheme: dark;
+  --ui-gray-0: #151318;
+  --ui-gray-50: #18161c;
+  --ui-gray-100: #1c1920;
+  --ui-gray-150: #201c24;
+  --ui-gray-200: #26222b;
+  --ui-gray-300: #2c2832;
+  --ui-gray-400: #35303c;
+  --ui-gray-500: #423d4b;
+  --ui-gray-600: #534c5e;
+  --ui-gray-700: #6d6577;
+  --ui-text-strong: #efedf6;
+  --ui-text-emphasis: #e3dfe9;
+  --ui-text: #d7d2dd;
+  --ui-text-soft: #c7c1ce;
+  --ui-text-muted: #b8b1be;
+  --ui-text-subtle: #a69dae;
+  --ui-text-faint: #8b8697;
+  --ui-text-disabled: #66606c;
+  --ui-accent-300: #534373;
+  --ui-accent-400: #63518f;
+  --ui-accent-500: #7e61b6;
+  --ui-accent-600: #8173e0;
+  --ui-accent-700: #685cc6;
+  --ui-accent-text-light: #927aad;
+  --ui-accent-text-vivid: #9f96f7;
+  --ui-accent-text-soft: #ae8fca;
+  --ui-accent-text: #afacff;
+  --ui-accent-text-muted: #c7b3e3;
+  --ui-accent-text-deep: #d7bef5;
+  --ui-danger-bg: #351f23;
+  --ui-danger-line: #693f47;
+  --ui-danger-text: #f7a3a6;
+  --ui-success-bg: #1f2a1c;
+  --ui-success-line: #3b553d;
+  --ui-success-text: #94ce9f;
+  --ui-warning-bg: #2d2515;
+  --ui-warning-line: #594b2c;
+  --ui-warning-text: #e8ba8d;
+  --ui-info-bg: #1b292c;
+  --ui-info-line: #33535b;
+  --ui-info-text: #9dbdff;
+}
+
+:root {
+  color-scheme: light;
+  --ui-gray-0: #ffffff;
+  --ui-gray-50: #fbf9fe;
+  --ui-gray-100: #f5f4f8;
+  --ui-gray-150: #efe9f8;
+  --ui-gray-200: #e7dff0;
+  --ui-gray-300: #ded6ea;
+  --ui-gray-400: #d4c9e4;
+  --ui-gray-500: #c6b8de;
+  --ui-gray-600: #b8a8cf;
+  --ui-gray-700: #9b8eab;
+  --ui-text-strong: #2f2540;
+  --ui-text-emphasis: #3d3349;
+  --ui-text: #4d3c5d;
+  --ui-text-soft: #624f74;
+  --ui-text-muted: #706379;
+  --ui-text-subtle: #826c93;
+  --ui-text-faint: #918a9f;
+  --ui-text-disabled: #b2a5c1;
+  --ui-accent-300: #baa8e2;
+  --ui-accent-400: #a794dc;
+  --ui-accent-500: #9375cf;
+  --ui-accent-600: #7764df;
+  --ui-accent-700: #5d48c8;
+  --ui-accent-text-light: #a38bbe;
+  --ui-accent-text-vivid: #7764df;
+  --ui-accent-text-soft: #8c6da7;
+  --ui-accent-text: #5945bd;
+  --ui-accent-text-muted: #644589;
+  --ui-accent-text-deep: #513170;
+  --ui-danger-bg: #fdeef0;
+  --ui-danger-line: #e3b9c0;
+  --ui-danger-text: #9b2a3a;
+  --ui-success-bg: #ebf4e9;
+  --ui-success-line: #c3dcc4;
+  --ui-success-text: #24502f;
+  --ui-warning-bg: #f6f0e3;
+  --ui-warning-line: #e7dbc2;
+  --ui-warning-text: #5c3605;
+  --ui-info-bg: #e6eff1;
+  --ui-info-line: #9fbcc4;
+  --ui-info-text: #274eab;
+}
+
+:root[data-theme='dark'] {
+  @include dark-palette;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    @include dark-palette;
+  }
+}
+
+// What cannot be solved through the palette.
+@mixin dark-details {
+  .brand-logo-light {
+    display: none !important;
+  }
+  .brand-logo-dark {
+    display: block !important;
+  }
+}
+
+:root[data-theme='dark'] {
+  @include dark-details;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    @include dark-details;
+  }
+}
+
+.brand-logo-dark {
+  display: none !important;
+}
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+
+  .material-icons-outlined {
+    font-size: 20px;
+  }
+}

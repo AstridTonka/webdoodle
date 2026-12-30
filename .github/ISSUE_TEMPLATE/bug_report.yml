@@ -1,0 +1,44 @@
+name: Bug report / Fehler melden
+description: Something does not work as expected. / Etwas funktioniert nicht wie erwartet.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or German. / Du kannst auf Deutsch oder Englisch schreiben.
+        Please report security problems privately in the “Security” tab. / Sicherheitslücken bitte vertraulich im Reiter „Security“ melden.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do? / Was hast du gemacht?
+      placeholder: "1. …  2. …  3. …"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect? / Was ist passiert, und was hast du erwartet?
+      description: Screenshots help. / Bildschirmfotos helfen.
+    validations:
+      required: true
+  - type: dropdown
+    id: variant
+    attributes:
+      label: Which studio? / Welches Studio?
+      options:
+        - Online (webdoodle.de)
+        - On my computer / Auf meinem Rechner
+        - Exported website / Exportierte Website
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown under “?” in the bottom left corner of the studio. / Steht im Studio unten links unter „?“.
+      placeholder: 0.9.0-beta.1
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and system / Browser und System
+      placeholder: Firefox 146, Windows 11

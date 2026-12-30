@@ -1,0 +1,12 @@
+// Default palette; project CSS custom properties override these values.
+:root {
+    --brand:   #3288bd;  // Hauptfarbe
+    --accent:  #9b59b6;  // Akzentfarbe
+    --info:    #4fa8d1;  // Information
+    --success: #219570;  // Erfolg
+    --warning: #fdae61;  // Warnung
+    --danger:  #d53e4f;  // Fehler
+    --neutral: #626262;  // Neutral
+    --light:   #e4e4e4;  // Hell
+    --dark:    #2e2e2c;  // Dunkel
+}

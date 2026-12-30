@@ -1,0 +1,36 @@
+/* Header for webdoodle.de. The editor project contains the link text, target and colours. */
+.site-root .site-header .chrome-row-inner {
+  grid-template-columns: minmax(0, 1fr) 0 auto;
+}
+.site-root .site-header .chrome-zone-right {
+  flex-wrap: nowrap;
+}
+.site-root .site-header [data-chrome-item="studio-link"] > a {
+  order: 5;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+  line-height: 1.15;
+  text-decoration: none;
+  letter-spacing: -.015em;
+  font-family: var(--font-heading);
+}
+.site-root .site-header [data-chrome-item="studio-link"] > a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-decoration-color: #ef9000;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .32em;
+}
+@media (max-width: 480px) {
+  .site-root .site-header .chrome-row-inner { column-gap: 0 !important; }
+  .site-root .site-header .chrome-zone-left { padding-right: 5px; }
+  .site-root .site-header .chrome-brand,
+  .site-root .site-header .chrome-brand img { max-width: 100%; min-width: 0; }
+  .site-root .site-header :is(.nav-toggle, .site-search-toggle) {
+    width: 36px;
+    min-width: 36px;
+    padding: 0;
+    margin: 0;
+  }
+}

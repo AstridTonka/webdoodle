@@ -1,0 +1,11 @@
+node_modules/
+.tmp/
+*.log
+.runtime/
+.backups/
+
+# Betriebssystem und Editor
+Thumbs.db
+.DS_Store
+.vscode/
+.claude/settings.local.json

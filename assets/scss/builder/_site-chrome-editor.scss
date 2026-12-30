@@ -1,0 +1,88 @@
+.modal.site-chrome-modal { width: min(1440px,calc(100vw - 40px)); max-width: none; height: min(960px,calc(100dvh - 40px)); overflow: hidden; }
+.chrome-editor { display: flex; flex-direction: column; height: 100%; min-height: 0; color: var(--ui-text); }
+.chrome-toolbar { display: flex; flex-shrink: 0; align-items: center; gap: 18px; padding: 18px 58px 18px 22px; border-bottom: 1px solid var(--ui-gray-200); background: var(--ui-gray-50); }
+.chrome-toolbar h2 { margin: 4px 0 0; font-size: 22px; letter-spacing: -.6px; }
+.chrome-toolbar .modal-eyebrow { font-size: 10px; }
+.chrome-devices { display: flex; flex-wrap: wrap; gap: 5px; margin-left: auto; }
+.chrome-devices .btn { font-size: 12px; gap: 6px; padding: 8px 10px; }
+.chrome-devices .btn[aria-pressed=true] { background: var(--ui-gray-150); border-color: var(--ui-gray-600); color: var(--ui-accent-text-deep); }
+.chrome-history { display: flex; gap: 4px; }
+.chrome-editor-workspace { display: grid; grid-template-columns: 290px minmax(0,1fr); flex: 1; min-height: 0; }
+.chrome-controls { padding: 20px; overflow: auto; border-right: 1px solid var(--ui-gray-200); background: var(--ui-gray-0); }
+.chrome-controls .field { margin-bottom: 15px; min-width: 0; }
+.chrome-controls .field > span { color: var(--ui-text-soft); font-size: 13px; line-height: 1.5; }
+.chrome-controls :is(input,select,textarea) { font-size: 13px; min-width: 0; }
+.chrome-controls input:not([type=checkbox]),.chrome-controls select,.chrome-controls textarea { width: 100%; padding: 9px 10px; border: 1px solid var(--ui-gray-400); border-radius: 6px; background: var(--ui-gray-0); color: var(--ui-text-emphasis); }
+.chrome-controls .config-check { font-size: 13px; line-height: 1.5; color: var(--ui-text-soft); }
+.chrome-controls .small-note { font-size: 12px; line-height: 1.6; color: var(--ui-text-muted); }
+.chrome-controls h3 { margin: 22px 0 16px; font-size: 16px; }
+.chrome-controls .field-row { gap: 10px; }
+.chrome-palette { border-block: 1px solid var(--ui-gray-200); padding-block: 18px; margin-block: 18px; }
+.chrome-palette > strong { font-size: 13px; }
+.chrome-palette > summary { font-size: 13px; font-weight: 600; cursor: pointer; }
+.chrome-palette > p,.chrome-palette > small { display: block; font-size: 12px; line-height: 1.55; color: var(--ui-text-muted); }
+.chrome-palette > div { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; }
+.chrome-palette button { border: 1px solid var(--ui-gray-300); border-radius: 6px; background: var(--ui-gray-50); padding: 10px 7px; font: inherit; font-size: 12px; line-height: 1.5; color: var(--ui-accent-text-muted); cursor: grab; }
+.chrome-color { display: flex; align-items: center; gap: 7px; }
+.chrome-color > .field { flex: 1; }
+.chrome-color input[type=color] { height: 36px; padding: 3px; }
+.chrome-color > .btn { padding: 6px 8px; margin-top: 7px; }
+.chrome-order { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 20px; }
+.chrome-order .btn { font-size: 11px; padding: 8px; }
+.chrome-global { padding-top: 18px; border-top: 1px solid var(--ui-gray-200); margin-top: 24px; }
+.chrome-global > summary { font-size: 13px; cursor: pointer; margin-bottom: 15px; }
+.chrome-editor-main { min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: auto; background: var(--ui-gray-100); }
+.chrome-preview-label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 12px 18px; color: var(--ui-text-muted); font-size: 12px; }
+.chrome-preview-stage { position: relative; flex: 1; min-height: 230px; overflow: hidden; margin: 0 16px 14px; border: 1px solid var(--ui-gray-300); border-radius: 8px; background: var(--ui-gray-0); }
+.chrome-preview-stage iframe { position: absolute; inset: 0 auto auto 0; max-width: none; border: 0; transform-origin: top left; background: var(--ui-gray-0); }
+.chrome-board { flex-shrink: 0; max-height: 340px; overflow: auto; padding: 0 16px 16px; display: grid; gap: 8px; }
+.chrome-board-row { border: 1px solid var(--ui-gray-300); border-radius: 7px; overflow: hidden; background: var(--ui-gray-0); }
+.chrome-board-row.is-current { border-color: var(--ui-accent-400); }
+.chrome-row-settings { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 7px 10px; border: 0; border-bottom: 1px solid var(--ui-gray-200); background: var(--ui-gray-50); color: var(--ui-text-soft); text-align: left; font-size: 13px; }
+.chrome-row-settings > small { font-size: 10px; color: var(--ui-text-subtle); }
+.chrome-board-zones { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+.chrome-board-zone { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; min-height: 54px; padding: 7px; min-width: 0; }
+.chrome-board-zone + .chrome-board-zone { border-left: 1px dashed var(--ui-gray-300); }
+.chrome-board-zone > span { flex-basis: 100%; color: var(--ui-text-subtle); font-size: 10px; }
+.chrome-chip { display: flex; align-items: center; gap: 7px; max-width: 100%; padding: 6px 8px; border: 1px solid var(--ui-gray-400); border-radius: 5px; background: var(--ui-gray-100); color: var(--ui-accent-text-muted); text-align: left; font-size: 12px; line-height: 1.5; cursor: grab; overflow-wrap: anywhere; }
+.chrome-chip.is-selected { background: var(--ui-gray-150); border-color: var(--ui-accent-500); color: var(--ui-accent-text-deep); }
+.chrome-chip > small { font-size: 10px; opacity: .7; }
+.chrome-chip-wrapper { display: inline-flex; max-width: 100%; min-width: 0; align-items: stretch; }
+.chrome-chip-wrapper > .chrome-chip { min-width: 0; border-right: 0; border-radius: 5px 0 0 5px; }
+.chrome-chip-remove { flex-shrink: 0; width: 28px; border: 1px solid var(--ui-gray-400); border-radius: 0 5px 5px 0; background: var(--ui-gray-100); color: var(--ui-text-subtle); font: inherit; font-size: 18px; line-height: 1; cursor: pointer; }
+.chrome-chip-remove:hover,.chrome-chip-remove:focus-visible { color: var(--ui-danger-text); background: var(--ui-danger-bg); border-color: var(--ui-danger-line); }
+.chrome-add { border: 1px dashed var(--ui-gray-400); border-radius: 5px; background: var(--ui-gray-0); color: var(--ui-accent-text-soft); min-width: 28px; min-height: 28px; cursor: pointer; }
+.chrome-add:hover { background: var(--ui-gray-150); }
+.chrome-element-tabs { display: flex; gap: 0; margin: 0 0 20px; border-bottom: 1px solid var(--ui-gray-200); }
+.chrome-element-tabs > .btn { flex: 1; border: 0; border-radius: 0; padding: 12px 5px; font-size: 12px; background: transparent; }
+.chrome-element-tabs > .btn[aria-selected=true] { color: var(--ui-accent-text-deep); background: var(--ui-gray-100); box-shadow: inset 0 -2px var(--ui-accent-500); }
+.chrome-links { display: grid; gap: 8px; margin-block: 18px; }
+.chrome-link-entry { border: 1px solid var(--ui-gray-300); border-radius: 5px; background: var(--ui-gray-0); }
+.chrome-link-entry > summary { display: flex; align-items: center; gap: 8px; padding: 10px; cursor: pointer; list-style: none; font-size: 12px; }
+.chrome-link-entry > summary::-webkit-details-marker { display: none; }
+.chrome-link-entry > summary > [data-chrome-link-title] { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.chrome-link-entry[open] > summary { border-bottom: 1px solid var(--ui-gray-150); background: var(--ui-gray-50); }
+.chrome-link-entry[open] > summary > :last-child { transform: rotate(180deg); }
+.chrome-link-entry [data-chrome-link-symbol] { display: inline-flex; width: 24px; flex-shrink: 0; font-size: 18px; align-items: center; justify-content: center; }
+.chrome-link-entry :is(svg,.wd-icon) { width: 18px; height: 18px; font-size: 18px; }
+.chrome-link-entry .chrome-flag { width: 24px; height: 16px; }
+.chrome-link-fields { padding: 12px; }
+.chrome-link-actions { display: flex; gap: 5px; margin-top: 12px; }
+.chrome-link-actions > .btn { padding: 6px 8px; font-size: 11px; }
+.chrome-link-add { display: flex; align-items: flex-end; gap: 6px; margin-bottom: 20px; }
+.chrome-link-add > .field { flex: 1; margin: 0; }
+.chrome-link-add > .btn { font-size: 11px; padding: 10px 8px; }
+.chrome-link-error { display: block; color: var(--ui-danger-text); font-size: 11px; margin-bottom: 8px; }
+.chrome-link-error:empty { display: none; }
+.chrome-element-picker { position: fixed; z-index: 30; max-height: 360px; overflow: auto; padding: 16px; border: 1px solid var(--ui-gray-400); border-radius: 10px; background: var(--ui-gray-0); box-shadow: 0 10px 40px #38204d26; }
+.chrome-element-picker > div:first-child { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 12px; }
+.chrome-element-picker > div:first-child > .btn { padding: 2px 8px; }
+.chrome-element-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; }
+.chrome-element-grid > button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 80px; padding: 10px 5px; border: 1px solid transparent; border-radius: 5px; color: var(--ui-text-soft); background: var(--ui-gray-0); font: inherit; font-size: 11px; line-height: 1.4; cursor: pointer; }
+[data-chrome-menu], [data-chrome-controls] h3 { overflow-wrap: anywhere; }
+[data-chrome-menu] strong { display: block; font-weight: 600; }
+.chrome-element-grid > button > span[aria-hidden] { font-size: 23px; line-height: 1; }
+.chrome-element-grid > button:is(:hover,:focus-visible) { border-color: var(--ui-accent-400); background: var(--ui-gray-100); }
+.chrome-element-grid > button:disabled { opacity: .4; cursor: default; }
+@media(max-width:900px) { .chrome-editor-workspace { grid-template-columns: 240px minmax(0,1fr); } .chrome-controls { padding: 14px; } .chrome-toolbar { gap: 8px; } .chrome-devices .btn { font-size: 0; gap: 0; } .chrome-history { display: none; } }
+@media(max-width:640px) { .modal.site-chrome-modal { width: calc(100vw - 16px); height: calc(100dvh - 16px); } .chrome-editor-workspace { display: flex; flex-direction: column-reverse; overflow: auto; } .chrome-controls { overflow: visible; border: 0; } .chrome-editor-main { flex-shrink: 0; min-height: 520px; overflow: visible; } .chrome-toolbar h2 { font-size: 17px; } .chrome-toolbar { flex-wrap: wrap; padding: 16px 44px 12px 14px; } .chrome-devices { margin-left: 0; } }

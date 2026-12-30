@@ -1,0 +1,69 @@
+@use "buttons";
+// Expose the same size for responsive "Auto" overrides of a custom desktop heading.
+@mixin heading-size($size) {
+  font-size: $size;
+  --design-heading-size: #{$size};
+}
+
+// Shared builder theme: all customer choices are runtime CSS custom properties.
+// Website components share the same project variables in preview and export.
+.site-root {
+  min-height: 100vh;
+  font-size: var(--body-size, 16px);
+  font-weight: var(--body-weight, 400);
+  letter-spacing: var(--body-tracking, 0em);
+  line-height: var(--body-leading, 1.65);
+  background-color: var(--paper);
+  background-image: linear-gradient(var(--page-overlay, transparent), var(--page-overlay, transparent)), var(--page-gradient, none), var(--page-image, none);
+  background-size: auto, auto, var(--page-image-size, cover);
+  background-position: center, center, var(--page-image-position, center);
+  background-repeat: no-repeat, no-repeat, var(--page-image-repeat, no-repeat);
+
+  .site-element :is(h1,h2,h3,h4,h5,h6) {
+    font-family: var(--font-heading, var(--font));
+    color: var(--heading, var(--ink));
+  }
+  @for $level from 1 through 6 {
+    .site-element h#{$level} {
+      font-family: var(--h#{$level}-font, var(--font-heading));
+      @include heading-size(var(--h#{$level}-size));
+      font-weight: var(--h#{$level}-weight, 600);
+      letter-spacing: var(--h#{$level}-tracking, 0em);
+      line-height: var(--h#{$level}-leading, 1.2);
+    }
+  }
+  .site-element h1 { @include heading-size(var(--h1-device-size,clamp(28px, 5.3vw, var(--h1-size, 60px)))); }
+  .site-element p { line-height: var(--body-leading, 1.65); }
+  .site-element.has-custom-color :is(h1, h2, h3, h4, h5, h6, p) { color: inherit; }
+  .hero-description { font-size: var(--body-text-size, 16px); color: var(--muted); opacity: 1; }
+  // The description has a reading width; it follows the element's alignment like the title.
+  .element-hero.align-center .hero-description { margin-inline: auto; }
+  .element-hero.align-right .hero-description { margin-left: auto; }
+  .element-card p { font-size: calc(var(--body-absolute-size, 16px) * .875); color: var(--muted); opacity: 1; }
+  .element-text p { font-size: var(--body-text-size, 16px); }
+  .text-link { color: var(--link); }
+  .text-link:hover { text-decoration: underline; }
+  .site-element a:not(.site-button):not(.btn) { color: var(--link); transition: color .3s ease, text-decoration-color .3s ease; }
+  .site-element a:not(.site-button):not(.btn):is(:hover,:focus-visible) { color: var(--link-hover,var(--link)); }
+  .site-header, .site-footer { border-color: var(--border); }
+  .site-brand { color: var(--secondary); }
+  .site-header { background: color-mix(in srgb, var(--paper) 94%, transparent); }
+  .site-footer { background: color-mix(in srgb, var(--paper) 94%, transparent); color: var(--muted); opacity: 1; }
+  .nav-contact { border-color: var(--border); }
+  .element-card, .element-form { background: var(--surface); }
+  .site-section:nth-child(even) { background: color-mix(in srgb, var(--surface) 85%, transparent); }
+  .site-section:nth-child(even) .element-card { background: var(--paper); }
+  .element-scene { background: color-mix(in srgb, var(--accent) 45%, var(--paper)); }
+  .site-form input:not([type="checkbox"]), .site-form textarea { border-color: var(--border); }
+  .site-form label { font-size: calc(var(--body-absolute-size, 16px) * .75); }
+  .site-form input:not([type="checkbox"]), .site-form textarea { font-size: calc(var(--body-absolute-size, 16px) * .875); }
+  .site-form .form-status { color: var(--danger); }
+  .scene-label { color: var(--secondary); }
+  .site-button { @include buttons.builder-button; }
+  .site-button > span:not([aria-hidden]) { font-size: inherit; font-weight: inherit; }
+  @media (max-width: 760px) {
+    .site-element h2 { @include heading-size(var(--h2-device-size,min(var(--h2-size, 40px), 36px))); }
+    .site-element h1 { @include heading-size(var(--h1-device-size,min(var(--h1-size, 60px), 48px))); }
+    .site-button { max-width: 100%; white-space: normal; }
+  }
+}

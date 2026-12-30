@@ -1,0 +1,13 @@
+.spacing-range-control { display: grid; grid-template-columns: minmax(40px,1fr) 66px; align-items: center; gap: 10px; min-width: 0; width: 100%; }
+.spacing-range-control > input[type=number] { grid-column: 2; grid-row: 1; min-width: 0; width: 100%; margin: 0; font-variant-numeric: tabular-nums; text-align: right; }
+.spacing-range-control > input[type=range] { grid-column: 1; grid-row: 1; appearance: none; min-width: 0; width: 100%; height: 6px; padding: 0; margin: 14px 0; border: 0; border-radius: 99px; background: linear-gradient(to right,var(--ui-accent-500) var(--spacing-progress,0%),var(--ui-gray-200) var(--spacing-progress,0%)); cursor: pointer; box-shadow: none; accent-color: var(--ui-accent-600); }
+.spacing-range-control > input[type=range]::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; border: 2px solid white; border-radius: 50%; background: #7764df; box-shadow: 0 1px 4px #59409155; }
+.spacing-range-control > input[type=range]::-moz-range-thumb { width: 12px; height: 12px; border: 2px solid white; border-radius: 50%; background: #7764df; box-shadow: 0 1px 4px #59409155; }
+.spacing-range-control > input[type=range]:focus-visible { outline: 2px solid var(--ui-accent-400); outline-offset: 5px; }
+.spacing-range-control > input[type=range]:disabled { opacity: .45; cursor: default; }
+.spacing-range-control:has(>[data-spacing-unit-select]) { grid-template-columns: minmax(40px,1fr) 62px 62px; gap: 7px; }
+.spacing-range-control > select { grid-column: 3; grid-row: 1; min-width: 0; width: 100%; margin: 0; padding-inline: 6px; }
+// Slider fields need the full width: one per row, also in flex rows (header/footer designer, inspector).
+.field-row:has(.spacing-range-control) { grid-template-columns: minmax(0,1fr); flex-direction: column; gap: 0; }
+.spacing-length-input:has(>.spacing-range-control) { grid-template-columns: minmax(0,1fr) 64px; }
+.type-length-control:has(>.spacing-range-control) { grid-template-columns: minmax(0,1fr) 64px; }

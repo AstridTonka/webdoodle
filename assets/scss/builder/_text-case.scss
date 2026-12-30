@@ -1,0 +1,18 @@
+.site-root,.theme-preview {
+ text-transform:var(--body-transform,none);
+ font-variant-caps:var(--body-caps,normal);
+ font-synthesis:weight style;
+ .site-button,.theme-preview-button {
+  text-transform:var(--button-transform,none);
+  font-variant-caps:var(--button-caps,normal);
+  font-synthesis:weight style;
+ }
+}
+@for $level from 1 through 6 {
+ .site-root h#{$level},.theme-preview [data-preview-type="h#{$level}"] p {
+  text-transform:var(--h#{$level}-transform,none);
+  font-variant-caps:var(--h#{$level}-caps,normal);
+  font-synthesis:weight style;
+ }
+}
+.theme-preview h4 { text-transform:var(--h2-transform,none);font-variant-caps:var(--h2-caps,normal); }

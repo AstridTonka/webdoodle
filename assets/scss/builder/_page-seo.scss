@@ -1,0 +1,74 @@
+.modal.page-seo-modal { width: min(760px,calc(100vw - 40px)); }
+#page-edit-form { color: var(--ui-text-soft); }
+#page-edit-form :is(.field>span,.config-check) { font-size: 13px; line-height: 1.6; }
+#page-edit-form :is(input,select,textarea) { font-size: 13px; }
+#page-edit-form .small-note { font-size: 12px; line-height: 1.6; color: var(--ui-text-muted); }
+.page-seo-group { padding: 18px 0; border-top: 1px solid var(--ui-gray-200); }
+.page-seo-group > summary { font-size: 14px; font-weight: 600; cursor: pointer; color: var(--ui-accent-text-deep); margin-bottom: 16px; }
+section.page-seo-group > h3 { margin: 0 0 6px; font-size: 15px; color: var(--ui-text-strong); }
+.page-seo-group > .page-seo-preview { margin-top: 12px; }
+.page-seo-group > [data-seo-suggest] { margin: 4px 0 2px; }
+.page-seo-group > .seo-visible { padding: 12px 14px; border: 1px solid var(--ui-gray-200); border-radius: 8px; background: var(--ui-gray-50); font-weight: 600; color: var(--ui-text-strong); }
+.page-seo-group > .seo-visible + .small-note { margin-top: -6px; }
+// Folded expert settings: page dialog and wizard step “Suchdarstellung”.
+:is(.page-seo-expert,.wizard-expert) > summary small { margin-left: 6px; font-size: 11px; font-weight: 400; color: var(--ui-text-subtle); }
+.wizard-expert { margin: 6px 0 4px; padding: 14px 0 2px; border-top: 1px solid var(--ui-gray-200); }
+.wizard-expert > summary { margin-bottom: 14px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--ui-accent-text-deep); }
+// Length guide below search title and description.
+.seo-meter { display: grid; gap: 5px; margin: -8px 0 16px; --seo-meter-color: var(--ui-gray-300); }
+.seo-meter-bar { display: block; height: 4px; border-radius: 4px; background: var(--ui-gray-200); overflow: hidden; }
+.seo-meter-bar > i { display: block; width: var(--seo-meter-fill, 0%); height: 100%; border-radius: inherit; background: var(--seo-meter-color); transition: width .2s ease, background-color .2s ease; }
+.seo-meter > small { font-size: 11px; line-height: 1.4; color: var(--ui-text-subtle); }
+.seo-meter[data-state="good"] { --seo-meter-color: var(--ui-success-text); }
+.seo-meter[data-state="good"] > small { color: var(--ui-success-text); }
+.seo-meter:is([data-state="short"],[data-state="long"]) { --seo-meter-color: var(--ui-warning-text); }
+.seo-meter:is([data-state="short"],[data-state="long"]) > small { color: var(--ui-warning-text); }
+.page-seo-preview { padding: 18px; border: 1px solid var(--ui-gray-300); border-radius: 8px; background: var(--ui-gray-50); overflow-wrap: anywhere; }
+.page-seo-preview > small { display: block; color: #52635b; font-size: 12px; }
+.page-seo-preview > strong { display: block; margin: 5px 0; color: var(--ui-info-text); font-size: 19px; line-height: 1.4; font-weight: 500; }
+.page-seo-preview > p { margin: 0; color: var(--ui-text-soft); font-size: 13px; line-height: 1.6; }
+.page-seo-group > .config-check { margin-block: 14px; }
+// SEO texts with AI (folded): page dialog and wizard step “Suchdarstellung”.
+.seo-ai { display: grid; gap: 10px; margin: 14px 0 18px; padding: 14px 16px; border: 1px solid var(--ui-gray-200); border-radius: 10px; background: var(--ui-gray-50); }
+.seo-ai-head { display: grid; gap: 4px; cursor: pointer; list-style: none; }
+.seo-ai-head::-webkit-details-marker { display: none; }
+.seo-ai-head strong::before { content: "▸"; display: inline-block; margin-right: 7px; transition: transform .15s ease; }
+.seo-ai[open] .seo-ai-head strong::before { transform: rotate(90deg); }
+.seo-ai:not([open]) { gap: 0; }
+.seo-ai-head strong { font-size: 14px; color: var(--ui-text-strong); }
+.seo-ai-head small, .seo-ai .small-note { font-size: 12px; line-height: 1.5; color: var(--ui-text-muted); margin: 0; }
+.seo-ai .field { margin: 0; }
+.seo-ai-status { margin: 0; font-size: 12px; color: var(--ui-text-soft); }
+.seo-ai-status:empty { display: none; }
+.seo-ai-status.is-error { color: var(--ui-danger, #b3261e); }
+.seo-ai-steps { display: grid; gap: 10px; margin: 0; padding-left: 20px; font-size: 13px; color: var(--ui-text); }
+.seo-ai-steps > li { display: grid; gap: 8px; }
+.seo-ai-prompt > summary { font-size: 12px; color: var(--ui-text-soft); cursor: pointer; }
+.seo-ai-prompt textarea, .seo-ai-steps textarea { width: 100%; font: 12px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; }
+.page-seo-tip { margin: 6px 0 0; padding: 10px 12px; border: 1px solid var(--ui-warning-line); border-radius: 8px; background: var(--ui-warning-bg); color: var(--ui-warning-text); font-size: 12px; line-height: 1.5; }
+// SEO check in the export dialog.
+.seo-check { margin: 20px 0; padding: 14px 17px; border: 1px solid var(--ui-gray-200); border-radius: 8px; background: var(--ui-gray-0); color: var(--ui-text); }
+.seo-check > strong { display: block; font-size: 13px; font-weight: 600; color: var(--ui-text-strong); }
+.seo-check > ul { display: grid; gap: 10px; margin: 10px 0 0; padding: 0; list-style: none; max-height: 240px; overflow: auto; }
+.seo-check li { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: start; font-size: 13px; line-height: 1.5; }
+.seo-check-label { padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+.seo-check-warn .seo-check-label { background: var(--ui-warning-bg); color: var(--ui-warning-text); border: 1px solid var(--ui-warning-line); }
+.seo-check-tip .seo-check-label { background: var(--ui-gray-50); color: var(--ui-text-soft); border: 1px solid var(--ui-gray-200); }
+.seo-check-links { grid-column: 2; display: flex; flex-wrap: wrap; gap: 6px; }
+.seo-check-link { padding: 3px 9px; border: 1px solid var(--ui-gray-300); border-radius: 6px; background: var(--ui-gray-50); color: var(--ui-accent-text-deep); font: inherit; font-size: 12px; cursor: pointer; }
+.seo-check-link::after { content: " →"; }
+.seo-check-link:hover, .seo-check-link:focus-visible { border-color: var(--ui-accent-text-deep); }
+.seo-check > .small-note { margin: 10px 0 0; font-size: 12px; color: var(--ui-text-muted); }
+.export-ok.seo-check-ok { margin-top: -8px; }
+#page-edit-form > .text-button:first-child { display: block; margin: 0 0 12px; }
+
+// Sitemap note in the export dialog, or the missing address right where it is needed.
+.export-sitemap {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+  p, .field { margin: 0; width: 100%; }
+  .field { color: var(--ui-gray-900, inherit); font-size: 13px; }
+  .btn { min-height: 44px; }
+  code { overflow-wrap: anywhere; user-select: all; }
+}

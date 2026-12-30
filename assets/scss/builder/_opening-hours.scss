@@ -1,0 +1,20 @@
+// Opening hours: a calm table with today's row and the active season highlighted.
+.site-root {
+  .opening-hours { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+  .opening-hours > .opening-hours-title, .site-element .opening-hours > h3.opening-hours-title { margin: 0; font-size: 1.15em; color: var(--hours-title-color, var(--heading, inherit)); }
+  .opening-hours-status { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-weight: 600; color: var(--hours-closed-color, inherit); }
+  .opening-hours-status::before { content: ''; flex: 0 0 9px; width: 9px; height: 9px; border-radius: 50%; background: var(--hours-closed-color, var(--muted, #8c879e)); }
+  .opening-hours-status.is-open { color: var(--hours-open-color, inherit); }
+  .opening-hours-status.is-open::before { background: var(--hours-open-color, #2e9e57); box-shadow: 0 0 0 3px color-mix(in srgb, var(--hours-open-color, #2e9e57) 25%, transparent); }
+  .opening-hours-table { width: 100%; border-collapse: collapse; }
+  .opening-hours-table caption { padding: 4px 0 6px; text-align: left; font-size: .85em; font-weight: 600; color: var(--muted, inherit); }
+  .opening-hours-table th, .opening-hours-table td { padding: 6px 0; border-bottom: 1px solid var(--border, #dedce5); text-align: left; font-weight: 400; vertical-align: top; }
+  .opening-hours-table th { color: var(--hours-day-color, inherit); }
+  .opening-hours-table td { text-align: right; white-space: nowrap; color: var(--hours-time-color, inherit); }
+  .opening-hours-table tr.is-today th, .opening-hours-table tr.is-today td { font-weight: 700; color: var(--hours-today-color, var(--primary, inherit)); }
+  .opening-hours-table[data-hours-table="summer"]:not(.is-active), .opening-hours-table[data-hours-table="regular"]:not(.is-active):has(~ [data-hours-table="summer"].is-active) { opacity: .6; }
+  .opening-hours-note { margin: 0; font-size: .85em; color: var(--muted, inherit); }
+  .opening-hours-special, .opening-hours-upcoming { margin: 0; padding: 0; list-style: none; font-size: .9em; }
+  .opening-hours-special li, .opening-hours-upcoming li { padding: 3px 0; }
+  .opening-hours-upcoming li::before { content: '→ '; color: var(--primary, inherit); }
+}

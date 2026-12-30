@@ -1,0 +1,8 @@
+// Start screen: offer to restore a disk backup.
+.startup-backup-offer {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px;
+  margin: 0 0 14px; padding: 14px 16px; border-radius: 10px;
+  background: var(--ui-success-bg); border: 1px solid var(--ui-success-line); color: var(--ui-success-text); font-size: 13px; line-height: 1.5;
+  strong { color: var(--ui-success-text); }
+}
+.startup-backup-actions { display: flex; flex-wrap: wrap; gap: 8px; }

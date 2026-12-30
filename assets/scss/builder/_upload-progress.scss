@@ -1,0 +1,4 @@
+.upload-progress { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 10000; display: grid; gap: 7px; width: min(360px,calc(100vw - 32px)); padding: 14px 18px; border: 1px solid var(--ui-gray-500); border-radius: 10px; background: var(--ui-gray-0); color: var(--ui-text-emphasis); box-shadow: 0 5px 24px #32204426; font: 13px/1.5 system-ui,sans-serif; }
+.upload-progress[hidden] { display: none; }
+.upload-progress > span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.upload-progress > progress { width: 100%; height: 8px; accent-color: var(--ui-accent-600); }

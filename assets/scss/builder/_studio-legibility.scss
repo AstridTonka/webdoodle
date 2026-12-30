@@ -1,0 +1,251 @@
+// Editor legibility: minimum sizes and WCAG AA contrast (4.5:1 for text, 3:1 for icons).
+// Loaded last and only raises values that are too small or too pale. Layout and spacing stay unchanged.
+$ui-strong: var(--ui-text); // ≈ 8:1 on white
+$ui-text: var(--ui-text); // ≈ 7:1
+$ui-muted: var(--ui-text-soft); // ≈ 6:1
+$ui-subtle: var(--ui-text-muted); // ≈ 5:1, also ≥ 4.5:1 on light gray surfaces
+$ui-icon: var(--ui-text-muted); // ≈ 4.6:1, for icons
+$ui-accent: var(--ui-accent-text); // Violet with ≈ 6:1 on white
+
+:is(#app, #modal-root) {
+  // Kopfzeile
+  .project-badge {
+    font-size: 11px;
+    color: $ui-muted;
+    border-color: var(--ui-gray-300);
+  }
+  #save-state {
+    font-size: 12px;
+    color: $ui-muted;
+  }
+  .project-chevron,
+  .page-icon {
+    color: $ui-icon;
+  }
+  .avatar {
+    font-size: 11px;
+    color: var(--ui-warning-text);
+  }
+
+  // Sidebars and toolbox
+  .overline {
+    font-size: 10px;
+    color: $ui-subtle;
+  }
+  .panel-count {
+    font-size: 11px;
+    color: $ui-subtle;
+  }
+  .panel-intro {
+    font-size: 13px;
+    color: $ui-muted;
+  }
+  .search-box input {
+    font-size: 13px;
+  }
+  .search-box kbd {
+    font-size: 11px;
+    color: $ui-subtle;
+    border-color: var(--ui-gray-300);
+  }
+  .panel-heading .icon {
+    color: $ui-icon;
+  }
+  .drag-tip p,
+  .selection-hint p {
+    font-size: 12px;
+    color: $ui-muted;
+  }
+  .catalog-item strong {
+    font-size: 12px;
+    color: $ui-text;
+  }
+  .layer-section-title {
+    font-size: 12px;
+  }
+  .layer-section-title small,
+  .image-upload small {
+    font-size: 11px;
+    color: $ui-subtle;
+  }
+
+  // Canvas frame and status bar
+  .canvas-size {
+    color: $ui-subtle;
+  }
+  .browser-strip span {
+    font-size: 10px;
+  }
+  .btn-add {
+    color: $ui-accent;
+    border-color: var(--ui-accent-300);
+  }
+  .add-section-wrap > span {
+    font-size: 12px;
+    color: $ui-subtle;
+  }
+  .canvas-foot {
+    font-size: 12px;
+    color: $ui-subtle;
+  }
+  .editor-status {
+    color: $ui-muted;
+  }
+  .status-separator {
+    font-size: 11px;
+    color: $ui-subtle;
+  }
+  .icon-button:not(:disabled) .icon,
+  .icon-button:not(:disabled) .material-icons-outlined {
+    color: $ui-icon;
+  }
+  .icon-button.active .icon {
+    color: $ui-accent;
+  }
+
+  // Eigenschaften
+  .inspector-tabs {
+    color: $ui-muted;
+  }
+  .inspector-tabs button:not(.active):not([aria-selected='true']) {
+    color: $ui-muted;
+  }
+  .selected-type small {
+    font-size: 12px;
+    color: $ui-muted;
+  }
+  .selected-type .icon-button {
+    color: $ui-icon;
+  }
+  .field > span {
+    font-size: 12px;
+    color: $ui-text;
+  }
+  .field > span small {
+    font-size: 11px;
+    color: $ui-subtle;
+  }
+  .field input:not([type='color']):not([type='checkbox']):not([type='radio']),
+  .field textarea,
+  .field select {
+    font-size: 13px;
+    color: var(--ui-text-emphasis);
+  }
+  .field input::placeholder,
+  .field textarea::placeholder {
+    font-size: inherit;
+    color: var(--ui-text-subtle);
+    opacity: 1;
+  }
+  .small-note {
+    font-size: 12px;
+    color: $ui-muted;
+  }
+  .info-note {
+    font-size: 12px;
+    line-height: 1.6;
+    color: $ui-text;
+  }
+  .text-button {
+    font-size: 12px;
+    color: $ui-accent;
+  }
+  .panel-section-label {
+    font-size: 11px;
+    color: $ui-text;
+  }
+  .config-check {
+    color: $ui-strong;
+  }
+  .field-row > .btn,
+  .inspector-bottom .btn {
+    font-size: 12px;
+  }
+  .upload-button {
+    font-size: 12px;
+    color: $ui-accent;
+  }
+  .image-upload strong {
+    font-size: 12px;
+  }
+  .color-field code {
+    font-size: 11px;
+    color: $ui-muted;
+  }
+}
+
+// Compensate for the higher specificity of the original rules.
+#left-panel [role='tabpanel'] .panel-section-label,
+.inspector-property-group .panel-section-label {
+  font-size: 11px;
+  color: $ui-text;
+}
+
+// White text on the primary color only reaches 4.5:1 with the darker violet.
+:is(#app, #modal-root) .btn-primary:not(:disabled) {
+  background: var(--purple-dark);
+}
+:is(#app, #modal-root) .btn-primary:not(:disabled):hover {
+  background: var(--ui-accent-700);
+}
+
+// Visible keyboard focus everywhere in the editor.
+:is(#app, #modal-root) :is(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(#app, #modal-root) *,
+  :is(#app, #modal-root) *::before,
+  :is(#app, #modal-root) *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+// Export-Dialog
+#modal-root {
+  .export-stats strong {
+    color: $ui-accent;
+  }
+  .export-stats strong small {
+    font-size: 12px;
+  }
+  .export-stats span {
+    font-size: 12px;
+    color: $ui-muted;
+  }
+  .export-ok {
+    font-size: 13px;
+    color: var(--ui-success-text);
+  }
+  .export-warnings {
+    color: var(--ui-warning-text);
+  }
+  .export-warnings strong {
+    font-size: 13px;
+    color: var(--ui-warning-text);
+  }
+  .export-warnings li {
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--ui-warning-text);
+  }
+  .standard-modal > p:not([class]) {
+    color: $ui-text;
+  }
+}
+
+// "Automatisch" (automatic) state of a length field
+:is(#app, #modal-root) {
+  .auto-check {
+    margin: -10px 0 14px;
+    font-size: 12px;
+  }
+  .spacing-range-control.is-automatic > input[type='number'] {
+    opacity: 0.55;
+  }
+}

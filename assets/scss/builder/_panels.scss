@@ -1,0 +1,55 @@
+// Accordion, tabs and modal: variants of the free slider. Colors follow the design (--primary, --ink,
+// --border, --surface); the element's own colors, frame and rounding still apply to its box.
+.site-root {
+  .site-accordion { display: flex; flex-direction: column; gap: var(--panel-gap, 0px); width: 100%; border-top: 1px solid var(--panel-border, var(--border, #dedce5)); }
+  .accordion-item { border-bottom: 1px solid var(--panel-border, var(--border, #dedce5)); border-radius: var(--panel-radius, 0px); overflow: hidden; }
+  .site-accordion.has-gap { border-top: 0; }
+  .site-accordion.has-gap > .accordion-item { border: 1px solid var(--panel-border, var(--border, #dedce5)); }
+  .accordion-summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px var(--panel-pad-x, 4px); cursor: pointer; list-style: none; font-family: var(--font-heading, inherit); font-weight: 600; background: var(--panel-head-bg, transparent); color: var(--panel-head-color, var(--heading-color, var(--ink))); transition: background .3s ease, color .3s ease; }
+  .accordion-item[open] > .accordion-summary { background: var(--panel-active-bg, var(--panel-head-bg, transparent)); color: var(--panel-active-color, var(--panel-head-color, var(--heading-color, var(--ink)))); }
+  .accordion-summary::-webkit-details-marker { display: none; }
+  .accordion-summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
+  .accordion-marker { position: relative; flex: 0 0 14px; width: 14px; height: 14px; }
+  .accordion-marker::before, .accordion-marker::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 2px; margin-top: -1px; border-radius: 2px; background: var(--panel-marker-closed, var(--primary)); transition: transform .3s ease, background .3s ease; }
+  .accordion-item[open] > .accordion-summary .accordion-marker::before, .accordion-item[open] > .accordion-summary .accordion-marker::after { background: var(--panel-marker, var(--primary)); }
+  .accordion-marker::after { transform: rotate(90deg); }
+  .accordion-item[open] > .accordion-summary .accordion-marker::after { transform: rotate(0deg); }
+  .accordion-panel { display: flex; flex-direction: column; }
+  .accordion-panel > .content-slide-cell { min-height: 0; }
+  // Smooth opening and closing: browsers that can animate to "auto" height (Chrome, Edge) slide the
+  // panel open and shut; all others still fade the content in.
+  .accordion-item { interpolate-size: allow-keywords; }
+  .accordion-item::details-content { block-size: 0; overflow: clip; transition: block-size .35s ease, content-visibility .35s ease allow-discrete; }
+  .accordion-item[open]::details-content { block-size: auto; }
+  // Not in the editor: the canvas redraws often and would replay the fade each time.
+  &:not([data-editor-device]) .accordion-item[open] > .accordion-panel,
+  &:not([data-editor-device]) .tabs-panel:not([hidden]) { animation: site-panel-reveal .35s ease backwards; }
+
+  .site-tabs { display: flex; flex-direction: column; width: 100%; }
+  .tabs-list { display: flex; flex-wrap: wrap; gap: max(4px, var(--panel-gap, 4px)); margin-bottom: var(--panel-list-gap, 0px); border-bottom: var(--panel-list-line, 1px solid var(--panel-border, var(--border, #dedce5))); }
+  .tabs-tab { margin: 0 0 -1px; padding: 12px 18px; border: 0; border-bottom: 2px solid transparent; border-radius: var(--panel-tab-radius, 0px); background: var(--panel-head-bg, transparent); color: var(--panel-head-color, var(--muted, var(--ink))); font: inherit; font-weight: 600; cursor: pointer; transition: background .3s ease, color .3s ease, border-color .3s ease, box-shadow .3s ease, filter .3s ease; }
+  .tabs-tab[aria-selected="true"] { background: var(--panel-active-bg, var(--panel-head-bg, transparent)); color: var(--panel-active-color, var(--panel-head-color, var(--ink))); border-bottom-color: var(--panel-tab-indicator, var(--panel-marker, var(--primary))); }
+  .tabs-tab:hover { filter: brightness(1.05); }
+  .tabs-tab:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; border-radius: 4px; }
+  .tabs-panel { display: flex; flex-direction: column; border-radius: var(--panel-radius, 0px); overflow: hidden; }
+  .tabs-panel[hidden] { display: none; }
+  .tabs-panel:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+  .site-modal-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; width: 100%; }
+  .site-modal { width: min(640px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 0; border: 0; border-radius: calc(var(--radius, 8px) * 1.5); background: var(--surface, #fff); color: var(--ink); box-shadow: 0 24px 64px #0004; }
+  .site-modal::backdrop { background: #1a14284d; backdrop-filter: blur(2px); }
+  .site-modal[open] { animation: site-modal-in .3s ease backwards; }
+  .site-modal[open]::backdrop { animation: site-backdrop-in .3s ease backwards; }
+  .site-modal-box { position: relative; display: flex; flex-direction: column; }
+  .site-modal-close { position: absolute; top: 10px; right: 10px; z-index: 2; width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--paper, #f4f2f8); color: var(--ink); font-size: 20px; line-height: 1; cursor: pointer; transition: background .3s ease, color .3s ease; }
+  .site-modal-close:hover { background: var(--border, #dedce5); }
+  .site-modal-close:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+  // Editor: the window is shown below its button so its content can be edited.
+  .site-modal-preview { position: relative; width: 100%; padding: 22px 0 0; border-top: 1px dashed var(--border, #dedce5); }
+  .site-modal-preview-label { position: absolute; top: 4px; left: 0; font: 10px system-ui; letter-spacing: .06em; text-transform: uppercase; color: var(--muted, #8c879e); }
+  .site-modal-preview .site-modal-box { border-radius: calc(var(--radius, 8px) * 1.5); background: var(--surface, #fff); box-shadow: 0 8px 28px #0002; }
+}
+
+@keyframes site-panel-reveal { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@keyframes site-modal-in { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes site-backdrop-in { from { opacity: 0; } to { opacity: 1; } }

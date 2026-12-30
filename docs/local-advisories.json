@@ -1,0 +1,3442 @@
+{
+  "date": "2026-12-25",
+  "source": "https://github.com/github/advisory-database",
+  "commit": "d8c7dae2129a4bdc33f4a7ab09a5083e44f2be48",
+  "sha256": "70844436f27a0699c8924d52a324633582897df1b93c7dd475178dd7438c6e06",
+  "inventory": [
+    {
+      "name": "@asamuzakjp/css-color",
+      "version": "3.2.0"
+    },
+    {
+      "name": "@csstools/color-helpers",
+      "version": "5.1.0"
+    },
+    {
+      "name": "@csstools/css-calc",
+      "version": "2.1.4"
+    },
+    {
+      "name": "@csstools/css-color-parser",
+      "version": "3.1.0"
+    },
+    {
+      "name": "@csstools/css-parser-algorithms",
+      "version": "3.0.5"
+    },
+    {
+      "name": "@csstools/css-tokenizer",
+      "version": "3.0.4"
+    },
+    {
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2"
+    },
+    {
+      "name": "agent-base",
+      "version": "7.1.4"
+    },
+    {
+      "name": "anymatch",
+      "version": "3.1.3"
+    },
+    {
+      "name": "asynckit",
+      "version": "0.4.0"
+    },
+    {
+      "name": "binary-extensions",
+      "version": "2.2.0"
+    },
+    {
+      "name": "braces",
+      "version": "3.0.3"
+    },
+    {
+      "name": "call-bind-apply-helpers",
+      "version": "1.0.2"
+    },
+    {
+      "name": "chokidar",
+      "version": "3.5.3"
+    },
+    {
+      "name": "combined-stream",
+      "version": "1.0.8"
+    },
+    {
+      "name": "cssstyle",
+      "version": "4.6.0"
+    },
+    {
+      "name": "rrweb-cssom",
+      "version": "0.8.0"
+    },
+    {
+      "name": "data-urls",
+      "version": "5.0.0"
+    },
+    {
+      "name": "debug",
+      "version": "4.4.3"
+    },
+    {
+      "name": "decimal.js",
+      "version": "10.6.0"
+    },
+    {
+      "name": "delayed-stream",
+      "version": "1.0.0"
+    },
+    {
+      "name": "dunder-proto",
+      "version": "1.0.1"
+    },
+    {
+      "name": "entities",
+      "version": "9.0.0"
+    },
+    {
+      "name": "es-define-property",
+      "version": "1.0.1"
+    },
+    {
+      "name": "es-errors",
+      "version": "1.3.0"
+    },
+    {
+      "name": "es-object-atoms",
+      "version": "1.1.2"
+    },
+    {
+      "name": "es-set-tostringtag",
+      "version": "2.1.0"
+    },
+    {
+      "name": "esbuild",
+      "version": "0.28.2"
+    },
+    {
+      "name": "fake-indexeddb",
+      "version": "6.2.6"
+    },
+    {
+      "name": "fill-range",
+      "version": "7.1.1"
+    },
+    {
+      "name": "form-data",
+      "version": "4.0.7"
+    },
+    {
+      "name": "framer-motion",
+      "version": "14.6.0"
+    },
+    {
+      "name": "function-bind",
+      "version": "1.1.2"
+    },
+    {
+      "name": "get-intrinsic",
+      "version": "1.3.0"
+    },
+    {
+      "name": "get-proto",
+      "version": "1.0.1"
+    },
+    {
+      "name": "glob-parent",
+      "version": "5.1.2"
+    },
+    {
+      "name": "gopd",
+      "version": "1.2.0"
+    },
+    {
+      "name": "has-symbols",
+      "version": "1.1.0"
+    },
+    {
+      "name": "has-tostringtag",
+      "version": "1.0.2"
+    },
+    {
+      "name": "hasown",
+      "version": "2.0.4"
+    },
+    {
+      "name": "html-encoding-sniffer",
+      "version": "4.0.0"
+    },
+    {
+      "name": "http-proxy-agent",
+      "version": "7.0.2"
+    },
+    {
+      "name": "https-proxy-agent",
+      "version": "7.0.6"
+    },
+    {
+      "name": "iconv-lite",
+      "version": "0.6.3"
+    },
+    {
+      "name": "immutable",
+      "version": "4.3.9"
+    },
+    {
+      "name": "is-binary-path",
+      "version": "2.1.0"
+    },
+    {
+      "name": "is-extglob",
+      "version": "2.1.1"
+    },
+    {
+      "name": "is-glob",
+      "version": "4.0.3"
+    },
+    {
+      "name": "is-number",
+      "version": "7.0.0"
+    },
+    {
+      "name": "is-potential-custom-element-name",
+      "version": "1.0.1"
+    },
+    {
+      "name": "jsdom",
+      "version": "24.1.3"
+    },
+    {
+      "name": "lru-cache",
+      "version": "10.4.3"
+    },
+    {
+      "name": "math-intrinsics",
+      "version": "1.1.0"
+    },
+    {
+      "name": "mime-db",
+      "version": "1.52.0"
+    },
+    {
+      "name": "mime-types",
+      "version": "2.1.35"
+    },
+    {
+      "name": "motion",
+      "version": "14.6.0"
+    },
+    {
+      "name": "motion-dom",
+      "version": "14.6.0"
+    },
+    {
+      "name": "motion-utils",
+      "version": "14.6.0"
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3"
+    },
+    {
+      "name": "normalize-path",
+      "version": "3.0.0"
+    },
+    {
+      "name": "nwsapi",
+      "version": "2.2.28"
+    },
+    {
+      "name": "parse5",
+      "version": "8.1.1"
+    },
+    {
+      "name": "picomatch",
+      "version": "2.3.2"
+    },
+    {
+      "name": "psl",
+      "version": "1.15.0"
+    },
+    {
+      "name": "punycode",
+      "version": "2.3.1"
+    },
+    {
+      "name": "querystringify",
+      "version": "2.2.0"
+    },
+    {
+      "name": "readdirp",
+      "version": "3.6.0"
+    },
+    {
+      "name": "requires-port",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rrweb-cssom",
+      "version": "0.7.1"
+    },
+    {
+      "name": "safer-buffer",
+      "version": "2.1.2"
+    },
+    {
+      "name": "sass",
+      "version": "1.69.3"
+    },
+    {
+      "name": "saxes",
+      "version": "6.0.0"
+    },
+    {
+      "name": "source-map-js",
+      "version": "1.2.2"
+    },
+    {
+      "name": "symbol-tree",
+      "version": "3.2.4"
+    },
+    {
+      "name": "to-regex-range",
+      "version": "5.0.1"
+    },
+    {
+      "name": "tough-cookie",
+      "version": "4.1.4"
+    },
+    {
+      "name": "tr46",
+      "version": "5.1.1"
+    },
+    {
+      "name": "tslib",
+      "version": "2.8.1"
+    },
+    {
+      "name": "universalify",
+      "version": "0.2.0"
+    },
+    {
+      "name": "url-parse",
+      "version": "1.5.10"
+    },
+    {
+      "name": "w3c-xmlserializer",
+      "version": "5.0.0"
+    },
+    {
+      "name": "webidl-conversions",
+      "version": "7.0.0"
+    },
+    {
+      "name": "whatwg-encoding",
+      "version": "3.1.1"
+    },
+    {
+      "name": "whatwg-mimetype",
+      "version": "4.0.0"
+    },
+    {
+      "name": "whatwg-url",
+      "version": "14.2.0"
+    },
+    {
+      "name": "ws",
+      "version": "8.23.4"
+    },
+    {
+      "name": "xml-name-validator",
+      "version": "5.0.0"
+    },
+    {
+      "name": "xmlchars",
+      "version": "2.2.0"
+    }
+  ],
+  "reviewedRecords": 38877,
+  "advisories": [
+    {
+      "id": "GHSA-3fx5-fwvr-xrjg",
+      "modified": "2024-08-01T16:44:35Z",
+      "summary": "Regular Expression Denial of Service in ms",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ms"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.7.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8315"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/millisecond"
+        },
+        {
+          "type": "WEB",
+          "url": "https://nodesecurity.io/advisories/46"
+        },
+        {
+          "type": "WEB",
+          "url": "https://support.f5.com/csp/article/K46337613?utm_source=f5support&amp%3Butm_medium=RSS"
+        },
+        {
+          "type": "WEB",
+          "url": "https://support.f5.com/csp/article/K46337613?utm_source=f5support&amp;utm_medium=RSS"
+        },
+        {
+          "type": "WEB",
+          "url": "https://web.archive.org/web/20200227190911/http://www.securityfocus.com/bid/96389"
+        },
+        {
+          "type": "WEB",
+          "url": "http://www.openwall.com/lists/oss-security/2016/04/20/11"
+        },
+        {
+          "type": "WEB",
+          "url": "http://www.securityfocus.com/bid/96389"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8g7p-74h8-hg48",
+      "modified": "2021-09-07T19:45:18Z",
+      "summary": "Denial of Service in https-proxy-agent",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "https-proxy-agent"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.2.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-3736"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/TooTallNate/node-https-proxy-agent/commit/1c24219df87524e6ed973127e81f30801d658f07"
+        },
+        {
+          "type": "WEB",
+          "url": "https://hackerone.com/reports/319532"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/TooTallNate/node-https-proxy-agent"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://github.com/advisories/GHSA-8g7p-74h8-hg48"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/advisories/593"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g7q5-pjjr-gqvp",
+      "modified": "2021-09-10T20:28:19Z",
+      "summary": "Regular Expression Denial of Service in tough-cookie",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "tough-cookie"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.3.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15010"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/salesforce/tough-cookie/issues/92"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/salesforce/tough-cookie/commit/f1ed420a6a92ea7a5418df6e39e676556bc0c71d"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2017:2912"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2017:2913"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2018:1263"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2018:1264"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://github.com/advisories/GHSA-g7q5-pjjr-gqvp"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/salesforce/tough-cookie"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/6VEBDTGNHVM677SLZDEHMWOP3ISMZSFT"
+        },
+        {
+          "type": "WEB",
+          "url": "https://snyk.io/vuln/npm:tough-cookie:20170905"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/advisories/525"
+        },
+        {
+          "type": "WEB",
+          "url": "http://www.securityfocus.com/bid/101185"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-gxpj-cx7g-858c",
+      "modified": "2024-03-25T19:01:23Z",
+      "summary": "Regular Expression Denial of Service in debug",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "debug"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.6.9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "debug"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.0.0"
+                },
+                {
+                  "fixed": "3.1.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "debug"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.2.0"
+                },
+                {
+                  "fixed": "3.2.7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "debug"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "4.3.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-16137"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/issues/797"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/visionmedia/debug/issues/501"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/visionmedia/debug/pull/504"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/commit/4e2150207c568adb9ead8f4c4528016081c88020"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/commit/71169065b5262f9858ac78cc0b688c84a438f290"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/commit/b6d12fdbc63b483e5c969da33ea6adc09946b5ac"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/commit/f53962e944a87e6ca9bb622a2a12dffc22a9bb5a"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/visionmedia/debug"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.apache.org/thread.html/r8ba4c628fba7181af58817d452119481adce4ba92e889c643e4c7dd3@%3Ccommits.netbeans.apache.org%3E"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.apache.org/thread.html/rb5ac16fad337d1f3bb7079549f97d8166d0ef3082629417c39f12d63@%3Cnotifications.netbeans.apache.org%3E"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pv4c-p2j5-38j4",
+      "modified": "2026-01-23T20:10:56Z",
+      "summary": "Open Redirect in url-parse",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "url-parse"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.4.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-3774"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/209c296d302317268afbe19700a70c63ecbeb2d2"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/53b1794e54d0711ceb52505e0f74145270570d5a"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/d7b582ec1243e8024e60ac0b62d2569c939ef5de"
+        },
+        {
+          "type": "WEB",
+          "url": "https://hackerone.com/reports/384029"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/unshiftio/url-parse"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/compare/0.2.3...1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qhv9-728r-6jqg",
+      "modified": "2021-09-16T19:58:53Z",
+      "summary": "ReDoS via long string of semicolons in tough-cookie",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "tough-cookie"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.3.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1000232"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/salesforce/tough-cookie/commit/615627206357d997d5e6ff9da158997de05235ae"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/salesforce/tough-cookie/commit/e4fc2e0f9ee1b7a818d68f0ac7ea696f377b1534"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2016:2101"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2017:2912"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/security/cve/cve-2016-1000232"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://github.com/advisories/GHSA-qhv9-728r-6jqg"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/salesforce/tough-cookie"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.ibm.com/blogs/psirt/ibm-security-bulletin-ibm-api-connect-is-affected-by-node-js-tough-cookie-module-vulnerability-to-a-denial-of-service-cve-2016-1000232"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/advisories/130"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2mhh-w6q8-5hxw",
+      "modified": "2020-08-31T18:09:55Z",
+      "summary": "Remote Memory Disclosure in ws",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.0.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10518"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/29293ed11b679e0366fa0f6bb9310b330dafd795"
+        },
+        {
+          "type": "WEB",
+          "url": "https://gist.github.com/c0nrad/e92005446c480707a74a"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://github.com/advisories/GHSA-2mhh-w6q8-5hxw"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/releases/tag/1.0.1"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/advisories/67"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6663-c963-2gqg",
+      "modified": "2020-08-31T18:11:28Z",
+      "summary": "DoS due to excessively large websocket message in ws",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.1.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10542"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/nodejs/node/issues/7388"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://github.com/advisories/GHSA-6663-c963-2gqg"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/advisories/120"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5v72-xg48-5rpm",
+      "modified": "2026-07-17T18:28:06Z",
+      "summary": "Denial of Service in ws",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.6.0"
+                },
+                {
+                  "fixed": "1.1.5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "2.0.0"
+                },
+                {
+                  "fixed": "3.3.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/a810bfa44f08c84ff3f43cc71327e9bb5fb273ef"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/c4fe46608acd61fbf7397eadc47378903f95b78a"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/f8fdcd40ac8be7318a6ee41f5ceb7e77c995b407"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/websockets/ws"
+        },
+        {
+          "type": "WEB",
+          "url": "https://snyk.io/vuln/npm:ws:20171108"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8w57-jfpm-945m",
+      "modified": "2023-04-11T00:26:58Z",
+      "summary": "Denial of Service in http-proxy-agent",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "http-proxy-agent"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.1.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://hackerone.com/reports/321631"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/TooTallNate/node-http-proxy-agent/blob/2.0.0/index.js#L80"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/advisories/607"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hxcm-v35h-mg2x",
+      "modified": "2023-11-29T22:16:43Z",
+      "summary": "Prototype Pollution in querystringify",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "querystringify"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/querystringify/pull/19"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/querystringify/commit/422eb4f6c7c28ee5f100dcc64177d3b68bb2b080"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pc5p-h8pf-mvwp",
+      "modified": "2023-11-01T20:54:11Z",
+      "summary": "Machine-In-The-Middle in https-proxy-agent",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "https-proxy-agent"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.2.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/TooTallNate/node-https-proxy-agent/commit/36d8cf509f877fa44f4404fce57ebaf9410fe51b"
+        },
+        {
+          "type": "WEB",
+          "url": "https://hackerone.com/reports/541502"
+        },
+        {
+          "type": "WEB",
+          "url": "https://snyk.io/vuln/SNYK-JS-HTTPSPROXYAGENT-469131"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/advisories/1184"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6fc8-4gx4-v693",
+      "modified": "2021-10-06T22:05:51Z",
+      "summary": "ReDoS in Sec-Websocket-Protocol header",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.4.6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.2.2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0"
+                },
+                {
+                  "fixed": "5.2.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-6fc8-4gx4-v693"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32640"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/issues/1895"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/00c425ec77993773d823f018f64a5c44e17023ff"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/websockets/ws"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.apache.org/thread.html/rdfa7b6253c4d6271e31566ecd5f30b7ce1b8fb2c89d52b8c4e0f4e30@%3Ccommits.tinkerpop.apache.org%3E"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.netapp.com/advisory/ntap-20210706-0005"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9m6j-fcg5-2442",
+      "modified": "2026-02-03T22:11:36Z",
+      "summary": "Path traversal in url-parse",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "url-parse"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.1.0"
+                },
+                {
+                  "fixed": "1.5.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-27515"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/github/advisory-database/pull/6763"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/pull/197"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/d1e7e8822f26e8a49794b757123b51386325b2b0"
+        },
+        {
+          "type": "WEB",
+          "url": "https://advisory.checkmarx.net/advisory/CX-2021-4306"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/unshiftio/url-parse"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/compare/1.4.7...1.5.0"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2023/02/msg00030.html"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-ww39-953v-wcq6",
+      "modified": "2024-06-27T14:00:23Z",
+      "summary": "glob-parent vulnerable to Regular Expression Denial of Service in enclosure regex",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "glob-parent"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "5.1.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-28469"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/pull/36"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/pull/36/commits/c6db86422a9731d4f3d332ce4a81c27ea6b0ee46"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/commit/4a80667c69355c76a572a5892b0f133c8e1f457e"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/gulpjs/glob-parent"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/blob/6ce8d11f2f1ed8e80a9526b1dc8cf3aa71f43474/index.js%23L9"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/releases/tag/v5.1.2"
+        },
+        {
+          "type": "WEB",
+          "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBES128-1059093"
+        },
+        {
+          "type": "WEB",
+          "url": "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1059092"
+        },
+        {
+          "type": "WEB",
+          "url": "https://snyk.io/vuln/SNYK-JS-GLOBPARENT-1016905"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.oracle.com/security-alerts/cpujan2022.html"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hh27-ffr2-f2jc",
+      "modified": "2026-02-03T22:12:27Z",
+      "summary": "Open redirect in url-parse",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "url-parse"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.1.0"
+                },
+                {
+                  "fixed": "1.5.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3664"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/issues/205"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/issues/206"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/github/advisory-database/pull/6764"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/81ab967889b08112d3356e451bf03e6aa0cbb7e0"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/unshiftio/url-parse"
+        },
+        {
+          "type": "WEB",
+          "url": "https://huntr.dev/bounties/1625557993985-unshiftio/url-parse"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2023/02/msg00030.html"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-46c4-8wrp-j99v",
+      "modified": "2026-02-03T22:13:35Z",
+      "summary": "Improper Validation and Sanitization in url-parse",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "url-parse"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.1.0"
+                },
+                {
+                  "fixed": "1.4.5"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8124"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/github/advisory-database/pull/6762"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/3ecd256f127c3ada36a84d9b8dd3ebd14316274b"
+        },
+        {
+          "type": "WEB",
+          "url": "https://hackerone.com/reports/496293"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/unshiftio/url-parse"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-86wf-436m-h424",
+      "modified": "2021-03-31T21:09:25Z",
+      "summary": "Resource Exhaustion Denial of Service in http-proxy-agent ",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "http-proxy-agent"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.1.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-10196"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/TooTallNate/node-http-proxy-agent/commit/b7b7cc793c3226aa83f820ce5c277e81862d32eb"
+        },
+        {
+          "type": "WEB",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1567245"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/advisories/607"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-cwfw-4gq5-mrqx",
+      "modified": "2025-11-26T16:25:50Z",
+      "summary": "Regular Expression Denial of Service (ReDoS) in braces",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "braces"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "2.2.0"
+                },
+                {
+                  "fixed": "2.3.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-1109"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/braces/commit/abdafb0cae1e0c00f184abbadc692f4eaa98f451"
+        },
+        {
+          "type": "WEB",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1547272"
+        },
+        {
+          "type": "WEB",
+          "url": "https://snyk.io/vuln/npm:braces:20180219"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8v38-pw62-9cw2",
+      "modified": "2026-02-20T19:56:16Z",
+      "summary": "url-parse Incorrectly parses URLs that include an '@'",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "url-parse"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.5.7"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0639"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/ef45a1355375a8244063793a19059b4f62fc8788"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/unshiftio/url-parse"
+        },
+        {
+          "type": "WEB",
+          "url": "https://huntr.dev/bounties/83a6bc9a-b542-4a38-82cd-d995a1481155"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2023/02/msg00030.html"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2025/12/msg00024.html"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hgjh-723h-mx2j",
+      "modified": "2022-03-03T19:19:03Z",
+      "summary": "Authorization Bypass Through User-Controlled Key in url-parse",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "url-parse"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.5.8"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0686"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/d5c64791ef496ca5459ae7f2176a31ea53b127e5"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/unshiftio/url-parse"
+        },
+        {
+          "type": "WEB",
+          "url": "https://huntr.dev/bounties/55fd06cd-9054-4d80-83be-eb5a454be78c"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2023/02/msg00030.html"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.netapp.com/advisory/ntap-20220325-0006"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jf5r-8hm2-f872",
+      "modified": "2026-02-03T22:10:35Z",
+      "summary": "url-parse incorrectly parses hostname / protocol due to unstripped leading control characters.",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "url-parse"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.1.0"
+                },
+                {
+                  "fixed": "1.5.9"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0691"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/github/advisory-database/pull/6765"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/0e3fb542d60ddbf6933f22eb9b1e06e25eaa5b63"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/unshiftio/url-parse"
+        },
+        {
+          "type": "WEB",
+          "url": "https://huntr.dev/bounties/57124ed5-4b68-4934-8325-2c546257f2e4"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2023/02/msg00030.html"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.netapp.com/advisory/ntap-20220325-0006"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rqff-837h-mm52",
+      "modified": "2026-02-20T19:56:07Z",
+      "summary": "Authorization bypass in url-parse",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "url-parse"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.1.0"
+                },
+                {
+                  "fixed": "1.5.6"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0512"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/unshiftio/url-parse/commit/9be7ee88afd2bb04e4d5a1a8da9a389ac13f8c40"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/unshiftio/url-parse"
+        },
+        {
+          "type": "WEB",
+          "url": "https://huntr.dev/bounties/6d1bc51f-1876-4f5b-a2c2-734e09e8e05b"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2023/02/msg00030.html"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-cj88-88mr-972w",
+      "modified": "2025-04-14T22:13:25Z",
+      "summary": "glob-parent 6.0.0 vulnerable to Regular Expression Denial of Service",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "glob-parent"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.0.1"
+                }
+              ]
+            }
+          ],
+          "versions": [
+            "6.0.0"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-35065"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/opensearch-project/OpenSearch-Dashboards/issues/1103"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/pull/49"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/commit/32f6d52663b7addac38d0dff570d8127edf03f47"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/commit/3e9f04a3b4349db7e1962d87c9a7398cda51f339"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/gulpjs/glob-parent"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/gulpjs/glob-parent/releases/tag/v6.0.1"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.netapp.com/advisory/ntap-20230214-0010"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.snyk.io/vuln/SNYK-JS-GLOBPARENT-1314294"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.mend.io/vulnerability-database/CVE-2021-35065"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9vvw-cc9w-f27h",
+      "modified": "2023-01-13T17:19:08Z",
+      "summary": "debug Inefficient Regular Expression Complexity vulnerability",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "debug"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.0.0"
+                },
+                {
+                  "fixed": "3.1.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "debug"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.6.9"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20165"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/pull/504"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/commit/c38a0166c266a679c8de012d4eaccec3f944e685"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/commit/f53962e944a87e6ca9bb622a2a12dffc22a9bb5a"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/debug-js/debug"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/releases/tag/2.6.9"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/releases/tag/3.1.0"
+        },
+        {
+          "type": "WEB",
+          "url": "https://vuldb.com/?ctiid.217665"
+        },
+        {
+          "type": "WEB",
+          "url": "https://vuldb.com/?id.217665"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w9mr-4mfr-499f",
+      "modified": "2025-11-04T16:42:14Z",
+      "summary": "Vercel ms Inefficient Regular Expression Complexity vulnerability",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ms"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20162"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vercel/ms/pull/89"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vercel/ms/commit/caae2988ba2a37765d055c4eee63d383320ee662"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/vercel/ms"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/vercel/ms/releases/tag/2.0.0"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.netapp.com/advisory/ntap-20241108-0002"
+        },
+        {
+          "type": "WEB",
+          "url": "https://vuldb.com/?ctiid.217451"
+        },
+        {
+          "type": "WEB",
+          "url": "https://vuldb.com/?id.217451"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-72xf-g2v4-qvf3",
+      "modified": "2024-06-21T21:33:53Z",
+      "summary": "tough-cookie Prototype Pollution vulnerability",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "tough-cookie"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.1.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-26136"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/salesforce/tough-cookie/issues/282"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/salesforce/tough-cookie/commit/12d474791bb856004e858fdb1c47b7608d09cf6e"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/salesforce/tough-cookie"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/salesforce/tough-cookie/releases/tag/v4.1.3"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2023/07/msg00010.html"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/3HUE6ZR5SL73KHL7XUPAOEL6SB7HUDT2"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/6PVVPNSAGSDS63HQ74PJ7MZ3MU5IYNVZ"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.netapp.com/advisory/ntap-20240621-0006"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.snyk.io/vuln/SNYK-JS-TOUGHCOOKIE-5672873"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-grv7-fg5c-xmjg",
+      "modified": "2024-06-10T20:17:26Z",
+      "summary": "Uncontrolled resource consumption in braces",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "braces"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.0.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4068"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/braces/issues/35"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/braces/pull/37"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/braces/pull/40"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/braces/commit/415d660c3002d1ab7e63dbf490c9851da80596ff"
+        },
+        {
+          "type": "WEB",
+          "url": "https://devhub.checkmarx.com/cve-details/CVE-2024-4068"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/micromatch/braces"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/braces/blob/98414f9f1fabe021736e26836d8306d5de747e0d/lib/parse.js#L308"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3h5v-q93c-6h6q",
+      "modified": "2026-05-13T15:25:49Z",
+      "summary": "ws affected by a DoS when handling a request with many HTTP headers",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "2.1.0"
+                },
+                {
+                  "fixed": "5.2.4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.2.3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.5.10"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "8.0.0"
+                },
+                {
+                  "fixed": "8.17.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-3h5v-q93c-6h6q"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/issues/2230"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/pull/2231"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/22c28763234aa75a7e1b76f5c01c181260d7917f"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/4abd8f6de4b0b65ef80b3ff081989479ed93377e"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/e55e5106f10fcbaac37cfa89759e4cc0d073a52c"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/eeb76d313e2a00dd5247ca3597bba7877d064a63"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/websockets/ws"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-67mh-4wv8-2f99",
+      "modified": "2025-02-10T17:48:08Z",
+      "summary": "esbuild enables any website to send any requests to the development server and read the response",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "esbuild"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.25.0"
+                }
+              ]
+            }
+          ],
+          "database_specific": {
+            "last_known_affected_version_range": "<= 0.24.2"
+          }
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/evanw/esbuild/security/advisories/GHSA-67mh-4wv8-2f99"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/evanw/esbuild/commit/de85afd65edec9ebc44a11e245fd9e9a2e99760d"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/evanw/esbuild"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-fjxv-7rqg-78g4",
+      "modified": "2025-11-03T21:34:08Z",
+      "summary": "form-data uses unsafe random function in form-data for choosing boundary",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "form-data"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.5.4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "form-data"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.0.0"
+                },
+                {
+                  "fixed": "3.0.4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "form-data"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "4.0.4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/form-data/form-data/security/advisories/GHSA-fjxv-7rqg-78g4"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-7783"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/form-data/form-data/commit/3d1723080e6577a66f17f163ecd345a21d8d0fd0"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/benweissmann/CVE-2025-7783-poc"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/form-data/form-data"
+        },
+        {
+          "type": "WEB",
+          "url": "https://lists.debian.org/debian-lts-announce/2025/07/msg00023.html"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4x49-vf9v-38px",
+      "modified": "2025-09-15T21:59:11Z",
+      "summary": "debug@4.4.2 contains malware after npm account takeover",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "debug"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.4.2"
+                },
+                {
+                  "fixed": "4.4.3"
+                }
+              ]
+            }
+          ],
+          "versions": [
+            "4.4.2"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/security/advisories/GHSA-4x49-vf9v-38px"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59144"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/debug-js/debug/issues/1005"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/debug-js/debug"
+        },
+        {
+          "type": "WEB",
+          "url": "https://socket.dev/blog/npm-author-qix-compromised-in-major-supply-chain-attack"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.ox.security/blog/npm-packages-compromised"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3v7f-55p6-f55p",
+      "modified": "2026-03-27T21:36:24Z",
+      "summary": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "picomatch"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "4.0.4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "picomatch"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.0.0"
+                },
+                {
+                  "fixed": "3.0.2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "picomatch"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.3.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/picomatch/security/advisories/GHSA-3v7f-55p6-f55p"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33672"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/picomatch/commit/4516eb521f13a46b2fe1a1d2c9ef6b20ddc0e903"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/micromatch/picomatch"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-c2c7-rcm5-vvqj",
+      "modified": "2026-03-27T21:36:13Z",
+      "summary": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "picomatch"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "4.0.4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "picomatch"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.0.0"
+                },
+                {
+                  "fixed": "3.0.2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "picomatch"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.3.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/picomatch/security/advisories/GHSA-c2c7-rcm5-vvqj"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33671"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/micromatch/picomatch/commit/5eceecd27543b8e056b9307d69e105ea03618a7d"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/micromatch/picomatch"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wf6x-7x77-mvgw",
+      "modified": "2026-04-24T20:48:56Z",
+      "summary": "Immutable is vulnerable to Prototype Pollution",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0-rc.1"
+                },
+                {
+                  "fixed": "4.3.8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0"
+                },
+                {
+                  "fixed": "5.1.5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.8.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/security/advisories/GHSA-wf6x-7x77-mvgw"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-29063"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/issues/2178"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/commit/16b3313fdf2c5f579f10799e22869f6909abf945"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/commit/6e2cf1cfe6137e72dfa48fc2cfa8f4d399d113f9"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/commit/6ed4eb626906df788b08019061b292b90bc718cb"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/immutable-js/immutable-js"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v3.8.3"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v4.3.8"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v5.1.5"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-58qx-3vcg-4xpx",
+      "modified": "2026-05-18T19:02:40Z",
+      "summary": "ws: Uninitialized memory disclosure",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "8.0.0"
+                },
+                {
+                  "fixed": "8.20.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-58qx-3vcg-4xpx"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45736"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/c0327ec15a54d701eb6ccefaa8bef328cfc03086"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/websockets/ws"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-96hv-2xvq-fx4p",
+      "modified": "2026-07-13T15:31:39Z",
+      "summary": "ws: Memory exhaustion DoS from tiny fragments and data chunks",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.1.0"
+                },
+                {
+                  "fixed": "5.2.5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.2.4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.5.11"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "8.0.0"
+                },
+                {
+                  "fixed": "8.21.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-96hv-2xvq-fx4p"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48779"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/fd36cd864fcdf62a08273a99e19a7d975401fee8"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/bca91adf15677e47dbe4f959653452727be28b94"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/b5372ac67bb97a773727b8e9f5035a8123556d53"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/86d3e8a5fb0246ed373860c5fbb0de88824a27f7"
+        },
+        {
+          "type": "WEB",
+          "url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-48779.json"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/websockets/ws"
+        },
+        {
+          "type": "WEB",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2489661"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-48779"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:37272"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:36820"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:36754"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:34342"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:33574"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:33183"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:33173"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:33163"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:33160"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:33155"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:29197"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:27171"
+        },
+        {
+          "type": "WEB",
+          "url": "https://access.redhat.com/errata/RHSA-2026:26638"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g7r4-m6w7-qqqr",
+      "modified": "2026-06-12T20:08:53Z",
+      "summary": "esbuild allows arbitrary file read when running the development server on Windows",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "esbuild"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.27.3"
+                },
+                {
+                  "fixed": "0.28.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/evanw/esbuild/security/advisories/GHSA-g7r4-m6w7-qqqr"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/evanw/esbuild"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/evanw/esbuild/releases/tag/v0.28.1"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hmw2-7cc7-3qxx",
+      "modified": "2026-06-15T17:26:26Z",
+      "summary": "form-data: CRLF injection in form-data via unescaped multipart field names and filenames",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "form-data"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.5.6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "form-data"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.0.0"
+                },
+                {
+                  "fixed": "3.0.5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "form-data"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "4.0.6"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/form-data/form-data/security/advisories/GHSA-hmw2-7cc7-3qxx"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12143"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/form-data/form-data/commit/64190db548c0179e37206858e39f27cf513e9435"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/form-data/form-data/commit/be3f3cf553978bac15a5182f1f3c3d2d38ccf229"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/form-data/form-data/commit/c7133499c2ee1b80c678e411244f4442bf902045"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/form-data/form-data"
+        },
+        {
+          "type": "WEB",
+          "url": "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#multipart-form-data"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.npmjs.com/package/form-data"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v56q-mh7h-f735",
+      "modified": "2026-09-16T18:47:10Z",
+      "summary": "Immutable.js `List` 32-bit trie overflow → unrecoverable DoS",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0-rc.1"
+                },
+                {
+                  "fixed": "4.3.9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0-beta.1"
+                },
+                {
+                  "fixed": "5.1.8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.8.4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/security/advisories/GHSA-v56q-mh7h-f735"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59879"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/commit/a1a1ee412dcaa380ab325196283d06594ffe4b84"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/commit/f0bc997d8eb9886aff2236635aa210a95a04304a"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/immutable-js/immutable-js"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v3.8.4"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v4.3.9"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v5.1.8"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-xvcm-6775-5m9r",
+      "modified": "2026-09-03T16:38:01Z",
+      "summary": "Immutable: Hash-collision algorithmic complexity denial of service in Immutable.Map/Set",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0-beta.1"
+                },
+                {
+                  "fixed": "4.3.9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0-beta.1"
+                },
+                {
+                  "fixed": "5.1.8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "immutable"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.8.4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/security/advisories/GHSA-xvcm-6775-5m9r"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59880"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/commit/3dd7e5655012597a41873e328bf9142a8901527b"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/commit/e51d49fc612ded5ec4dfb94ff294d22074269b0f"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/immutable-js/immutable-js"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v3.8.4"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v4.3.9"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/immutable-js/immutable-js/releases/tag/v5.1.8"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-68fv-2mgg-jv7q",
+      "modified": "2026-10-05T23:31:22Z",
+      "summary": "source-map-js allows event-loop denial of service through indexed source-map section offsets",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "source-map-js"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.2.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93749"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/7rulnik/source-map-js/issues/76"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/7rulnik/source-map-js/pull/79"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/7rulnik/source-map-js/commit/cf7658058ceeaa8619d5ae0ec90be6905209d016"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/7rulnik/source-map-js"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/7rulnik/source-map-js/blob/c1cd8904bb7bd0c7fb5879fcda48134d82a27934/lib/source-node.js#L115-L118"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/7rulnik/source-map-js/releases/tag/v1.2.2"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.vulncheck.com/advisories/source-map-js-through-1.2.1-event-loop-denial-of-service"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wp8c-jm64-5g84",
+      "modified": "2026-12-21T19:30:50Z",
+      "summary": "parse5: denial of service through incorrect low-surrogate pairing",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "parse5"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "8.1.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133245"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/inikulin/parse5/pull/1921"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/inikulin/parse5/commit/9b57bf87db292b54337554d2fd21b2a54f0f1a36"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/inikulin/parse5"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/inikulin/parse5/blob/v8.1.0/packages/parse5/lib/tokenizer/preprocessor.ts#L80-L93"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/inikulin/parse5/releases/tag/v8.1.1"
+        },
+        {
+          "type": "WEB",
+          "url": "https://www.vulncheck.com/advisories/parse5-7.0.0-before-8.1.1-denial-of-service-via-preprocessor-processsurrogate"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "modified": "2026-12-01T18:12:48Z",
+      "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+      "affected": [
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "5.2.8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.2.7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.5.14"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "ecosystem": "npm",
+            "name": "ws"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "8.0.0"
+                },
+                {
+                  "fixed": "8.23.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-37g9-w4hg-h9qr"
+        },
+        {
+          "type": "ADVISORY",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140009"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/560e071478550f1227271b09993caff97753f1a1"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/718c33c8e1ca09a01403eaddea9119b02a63ccfe"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/8a10a6ad25b04b6a02c56d7237792b7e4ade12b7"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/commit/ace7248f685b10a87eff882e66c5b37fbee03d63"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/websockets/ws"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/releases/tag/5.2.8"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/releases/tag/6.2.7"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/releases/tag/7.5.14"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/websockets/ws/releases/tag/8.23.0"
+        }
+      ]
+    }
+  ]
+}
