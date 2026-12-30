@@ -29,7 +29,7 @@ export function sectionBackgroundControls(s, scope = 'section', device = 'deskto
   ) =>
     `<label class="upload-button">↑ ${label}<input type="file" data-section-upload="${key}" data-section-id="${s.id}" accept="${accept}" ${multiple ? 'multiple' : ''} hidden></label>${s[key] && !multiple && (wide || key !== 'backgroundImage') ? `<button type="button" class="text-button" data-action="section-bg-remove" data-key="${key}">${t('Entfernen')}</button>` : ''}`;
   const type = s.backgroundType;
-  return `<div class="section-background-controls" data-section-background="${s.id}" data-background-scope="${scope}"><div class="panel-section-label">${scope === 'element' ? 'CONTAINERHINTERGRUND' : 'ABSCHNITTSHINTERGRUND'}</div>${select(
+  return `<div class="section-background-controls" data-section-background="${s.id}" data-background-scope="${scope}"><div class="panel-section-label">${scope === 'element' ? t('CONTAINERHINTERGRUND') : t('ABSCHNITTSHINTERGRUND')}</div>${select(
     t('Hintergrund'),
     'backgroundType',
     type,

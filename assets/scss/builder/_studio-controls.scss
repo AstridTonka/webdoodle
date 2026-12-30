@@ -1,6 +1,6 @@
 .content-slider-list { grid-template-columns: minmax(0,1fr); }
 .content-slider-list > div { display: grid; grid-template-columns: minmax(0,1fr) repeat(4,28px); gap: 3px; align-items: center; }
-.content-slider-list .btn { overflow-wrap: anywhere; text-align: left; }
+.content-slider-list .btn { overflow-wrap: anywhere; white-space: normal; text-align: left; }
 .content-slider-list .icon-button { display: grid; place-items: center; width: 28px; height: 32px; padding: 0; }
 .corner-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin: 12px 0; }
 .corner-fields[hidden],[data-button-radius][hidden],[data-section-gradient-angle][hidden] { display: none !important; }

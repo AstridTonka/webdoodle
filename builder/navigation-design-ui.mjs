@@ -181,7 +181,7 @@ export function structureNavigationDesign(project, device, {openGroups = ['heade
   const panel =
     `<p class="small-note">${t('Diese Fläche erscheint bei der Anzeige mit Menüschalter. Das stellst du oben unter Kopfzeile ein.')}</p>` +
     select(t('Öffnungsart'), 'openStyle', nav.openStyle, [
-      ['fullscreen', t('Vollflächig')],
+      ['fullscreen', t('Bildschirmfüllend')],
       ['dropdown', t('Nach unten aufklappen')],
       ['left', t('Von links')],
       ['right', t('Von rechts')]

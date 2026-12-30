@@ -270,7 +270,7 @@ export function navigationControls(project, page, device, activePanel = 'links',
    'openStyle',
    nav.openStyle,
    [
-     ['fullscreen', t('Vollflächig')],
+     ['fullscreen', t('Bildschirmfüllend')],
      ['dropdown', t('Nach unten aufklappen')],
      ['left', t('Seitlich von links')],
      ['right', t('Seitlich von rechts')]
