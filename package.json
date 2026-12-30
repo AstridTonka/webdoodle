@@ -37,6 +37,11 @@
   "author": "Astrid Tonka Mähner",
   "homepage": "https://webdoodle.de",
   "license": "FSL-1.1-ALv2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AstridTonka/webdoodle.git"
+  },
+  "bugs": "https://github.com/AstridTonka/webdoodle/issues",
   "devDependencies": {
     "esbuild": "^0.28.2",
     "fake-indexeddb": "^6.2.6",
