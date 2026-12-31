@@ -1737,6 +1737,8 @@ test('complete font search filters each picker without changing selection or sav
  const picker='[data-font-picker]:has([data-field="settings.headingFont"])',search=`${picker} [data-font-search]`;
  s.find('[data-theme-group="fonts"]>summary').click();s.click(`${picker} [data-font-toggle]`);
  assert.equal(s.doc.activeElement,s.find(search));assert.equal(s.find(`${picker} [data-font-popup]`).hidden,false);
+ // The visitor learns before choosing that the browser fetches Google Fonts from Google.
+ assert.match(s.find(`${picker} .font-picker-note`).textContent,/direkt von Google/);assert.equal(s.find(`${picker} [data-font-popup]`).getAttribute('aria-describedby'),s.find(`${picker} .font-picker-note`).id);
  assert.equal(s.find('[data-field="settings.headingFont"]').querySelectorAll('optgroup[label="Google Fonts"] option').length,googleFontCatalog.length);
  const before=s.stored();s.set(search,'abeezee');assert.equal(s.find('[data-field="settings.headingFont"]').querySelectorAll('optgroup[label="Google Fonts"] option').length,1);assert.deepEqual(s.stored(),before);
  s.click(`${picker} [data-font-option="google-abeezee"]`);assert.equal(s.stored().settings.headingFont,'google-abeezee');assert.ok(s.find('.theme-preview link[data-google-fonts]').href.includes('family=ABeeZee:wght@400'));

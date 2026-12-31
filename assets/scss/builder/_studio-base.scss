@@ -3706,6 +3706,13 @@ button:disabled:hover {
   line-height: 1.5;
   min-height: 42px;
 }
+.font-picker-note {
+  flex-shrink: 0;
+  padding: 0 4px 8px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ui-text-muted);
+}
 .font-picker-options {
   overflow: auto;
   overscroll-behavior: contain;

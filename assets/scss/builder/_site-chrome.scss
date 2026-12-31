@@ -4,6 +4,9 @@
  .site-footer.site-chrome { background: transparent; border: 0; opacity: 1; }
  .chrome-row { min-width: 0; }
  .chrome-row-inner { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); width: 100%; max-width: var(--chrome-width,1240px); margin-inline: auto; align-items: center; }
+ // Header without a middle zone: each side gets the room it needs, so a menu can use the space beside a small logo.
+ // :where keeps the specificity of the rule above, own header styles still win.
+ :where(.site-header) .chrome-row-inner:where(:has(> .chrome-zone-center:empty)) { grid-template-columns: auto 0 auto; }
  .chrome-zone { display: flex; flex-wrap: wrap; align-items: center; min-width: 0; overflow-wrap: anywhere; }
  .chrome-zone-left { grid-column: 1; justify-content: flex-start; }
  .chrome-zone-center { grid-column: 2; justify-content: center; text-align: center; }

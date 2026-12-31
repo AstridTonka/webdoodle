@@ -82,3 +82,12 @@ test('header menu uses design or searched fonts per device, loads them and rejec
  menu.style.fontFamily='Arial;display:none';menu.responsive.mobile.fontFamily='google-gibtesnicht';
  const safe=Object.values(normalizeChromeLayout(p.settings.headerBuilder,'header').rows[0].zones).flat().find(block=>block.type==='menu');assert.equal(safe.style.fontFamily,undefined);assert.equal(safe.responsive.mobile?.fontFamily,undefined);
 });
+
+test('a header without a middle zone shares its width by content, a filled middle and the footer stay symmetric',t=>{
+ const rule=css.match(/\.site-root ([^{}]*zone-center:empty\)\))\{grid-template-columns:auto 0 auto\}/);assert.ok(rule);
+ assert.match(rule[1],/^:where\(\.site-header\) \.chrome-row-inner:where\(/);
+ const zones=fill=>{const p=project();if(fill)p.settings.headerBuilder.rows[0].zones.center.push({...newChromeBlock('text','middle'),text:'Mitte'});const dom=new JSDOM(websiteFiles(p,css,'')['index.html']);t.after(()=>dom.window.close());return dom.window.document;};
+ const empty=zones(false),filled=zones(true);
+ assert.equal(empty.querySelector('.site-header .chrome-row-inner > .chrome-zone-center').childNodes.length,0);
+ assert.ok(filled.querySelector('.site-header .chrome-row-inner > .chrome-zone-center').childNodes.length);
+});
